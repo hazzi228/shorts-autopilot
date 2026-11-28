@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:FreeWorkFeed/4258",
-  "tg:WebWorkerr/1262",
-  "tg:workfreelan/1183",
-  "tg:program_job/6686",
   "rss:https://www.fl.ru/projects/5528752/kanistra-vizualizatsiya-cherteji-3d-model.html",
   "tg:zakazy_freelance/78437",
   "tg:program_job/6687",
@@ -4999,7 +4995,11 @@
   "tg:freelancce/16914",
   "tg:FrWork3/16432",
   "tg:freelancce/16915",
-  "tg:program_job/7001"
+  "tg:program_job/7001",
+  "tg:program_job/7002",
+  "tg:program_job/7003",
+  "tg:freelancce/16916",
+  "tg:FreelanceBay/16875"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
