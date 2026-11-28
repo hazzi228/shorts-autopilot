@@ -7,6 +7,10 @@
 
 const DAY = 24 * 3600;
 const GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions";
+// Сайт-портфолио. Метка utm_source=otklik показывает в Яндекс.Метрике, что человек пришёл из откликов.
+const SITE = "hazzer-portfolio.vercel.app";
+const SITE_LINK = `https://${SITE}/?utm_source=otklik`;
+
 const MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.8-flash"];
 
 const HELP =
@@ -18,7 +22,7 @@ const HELP =
   "Заказчик написал ещё? Просто пришли его новое сообщение, я помню переписку.\n" +
   "/new начать новый диалог.\n\n" +
   "Чтобы Telegram не дал спам-блок: пиши первым не больше 10-15 новым людям в день, " +
-  "не отправляй один и тот же текст всем, ссылки и @бота давай только после ответа заказчика.";
+  "не отправляй один и тот же текст всем, ссылку на сайт давай только после ответа заказчика.";
 
 const ANSWER_BUTTONS = {
   inline_keyboard: [[
@@ -153,11 +157,11 @@ const FACTS =
   "рассылки; статистика) и сайты, лендинги (адаптив, формы заявок, оплата, заявки в Telegram). " +
   "Сделал два бота для продажи VPN-подписок с автовыдачей доступа, заказчики поставили 5 звёзд. " +
   "Делаю ботов для онлайн-школ: оплата и выдача доступа в закрытый канал. " +
-  "Примеры работ и отзывы собраны в боте @PortfolioHazzer_bot.";
+  `Примеры работ с фото, отзывы, цены и калькулятор стоимости — на моём сайте ${SITE_LINK}`;
 
 async function ask(env, dlg) {
   if (!env.GEMINI_API_KEY) return null;
-  const portfolioSent = dlg.history.some((m) => m.who === "me" && m.text.includes("@PortfolioHazzer_bot"));
+  const portfolioSent = dlg.history.some((m) => m.who === "me" && (m.text.includes(SITE) || m.text.includes("@PortfolioHazzer_bot")));
   const chatLog = dlg.history.map((m) => `${m.who === "me" ? "Я" : "Заказчик"}: ${m.text}`).join("\n\n");
   const avoid = (dlg.avoid || []).length
     ? `\n\nНе повторяй эти варианты, напиши по-другому:\n${dlg.avoid.join("\n---\n")}` : "";
@@ -169,7 +173,7 @@ async function ask(env, dlg) {
     "О себе только факты ниже, ничего не выдумывай. Цены и сроки не придумывай: если заказчик их спрашивает, " +
     "а данных не хватает, задай 1-2 уточняющих вопроса или поставь заготовку в квадратных скобках, например [цена] или [срок]. " +
     (portfolioSent ? "Ссылку на портфолио уже давал, не повторяй её. "
-      : "Если уместно, один раз предложи посмотреть работы и отзывы в @PortfolioHazzer_bot. ") +
+      : `Если уместно, один раз предложи посмотреть работы, цены и калькулятор на сайте: ${SITE_LINK} (ссылку пиши ровно так). `) +
     "Других ссылок и @ не добавляй. Предоплату или работу без оплаты не обещай.\n" +
     "Формат ответа: только текст сообщения. Если в переписке есть признаки обмана (просят заплатить тебе, " +
     "скачать файл, перейти на сомнительный сайт, сделать бесплатное «тестовое» целиком), добавь в конце " +
@@ -195,8 +199,10 @@ async function ask(env, dlg) {
         const warn = warnAt >= 0 ? lines.slice(warnAt).join(" ").replace(/^\s*⚠️\s*/, "").trim() : "";
         let reply = (warnAt >= 0 ? lines.slice(0, warnAt) : lines).join("\n").trim().replace(/^["«]|["»]$/g, "");
         // Лишние ссылки и чужие @ в ответе: перегенерируем следующей моделью.
-        const mentions = (reply.match(/@\w+/g) || []).filter((m) => m !== "@PortfolioHazzer_bot");
-        if (reply.length < 10 || reply.length > 1200 || mentions.length || /https?:|t\.me\//.test(reply)) break;
+        const mentions = reply.match(/@\w+/g) || [];
+        // Разрешена только ссылка на сайт-портфолио, любые другие ссылки — перегенерация.
+        const otherLinks = reply.replaceAll(SITE_LINK, "").replaceAll(`https://${SITE}`, "").replaceAll(SITE, "");
+        if (reply.length < 10 || reply.length > 1200 || mentions.length || /https?:|t\.me\/|www\./.test(otherLinks)) break;
         return { reply, warn };
       } catch (e) {
         console.error(`${model}: ${e}`);
