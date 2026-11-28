@@ -1005,3 +1005,11 @@ RuntimeError: raqm_layout() failed.
 [2026-11-28 14:06:39] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713223398441601046
 [2026-11-28 14:18:21] Отправлен в черновики TikTok: Что будет, если интернет отключат на неделю? 📵
 [2026-11-28 14:18:21] Готово: 2026-11-28 14-18 internet-off-week.mp4
+[2026-11-28 17:05:26] Собираю ролик: nokia-snake (Самая известная игра в телефоне появилась в 1997 году 🐍), осталось сценариев: 5
+[2026-11-28 17:06:51] Ролик собран
+[2026-11-28 17:06:53] Загружен на YouTube: https://youtube.com/shorts/aNgVuNkQJLk
+[2026-11-28 17:06:53] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AfkvSbrfbUT1y2_b7m4UZkX"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-11-28 17:06:56] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713269960940013590
+[2026-11-28 17:22:24] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-11-28 17:22:28] Ролик и описание для TikTok отправлены в бот
+[2026-11-28 17:22:28] Готово: 2026-11-28 17-22 nokia-snake.mp4
