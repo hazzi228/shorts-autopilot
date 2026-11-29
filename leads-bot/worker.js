@@ -8,7 +8,7 @@
 const DAY = 24 * 3600;
 const GEMINI_API = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions";
 // Сайт-портфолио. Метка utm_source=otklik показывает в Яндекс.Метрике, что человек пришёл из откликов.
-const SITE = "hazzer-portfolio.vercel.app";
+const SITE = "hazzerdev.ru";
 const SITE_LINK = `https://${SITE}/?utm_source=otklik`;
 
 const MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-3.8-flash"];
