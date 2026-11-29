@@ -3,7 +3,7 @@
 // Клиент выбирает услугу, мастера, день и время, оставляет номер, и запись сохраняется.
 // Владелец сразу получает уведомление, а клиент за 2 часа до визита получает напоминание.
 // Это демо, поэтому клиент после записи видит и то, как уведомление выглядит у владельца.
-// Записи хранятся в Cloudflare KV, напоминания рассылает cron (см. wrangler.toml).
+// Записи хранятся в Cloudflare KV, напоминания рассылает будильник (класс Reminder ниже).
 
 const TZ = 3; // Москва, UTC+3
 const DAY = 24 * 3600;
@@ -41,12 +41,33 @@ export default {
     }
     const update = await request.json();
     ctx.waitUntil(handle(env, update).catch((e) => console.error("Ошибка", e.stack || e)));
+    ctx.waitUntil(kickReminder(env).catch((e) => console.error("Будильник", e.stack || e)));
     return new Response("ok");
   },
-  async scheduled(event, env, ctx) {
-    ctx.waitUntil(remind(env).catch((e) => console.error("Напоминания", e.stack || e)));
-  },
 };
+
+// Бесплатные cron-триггеры на аккаунте заняты другими ботами, поэтому напоминания
+// рассылает будильник Durable Object: он срабатывает каждые 15 минут и сам себя переставляет.
+// Завести его достаточно один раз, это делает любое сообщение боту.
+const TICK = 15 * 60 * 1000;
+export class Reminder {
+  constructor(state, env) {
+    this.state = state;
+    this.env = env;
+  }
+  async fetch() {
+    if (!(await this.state.storage.getAlarm())) await this.state.storage.setAlarm(Date.now() + 5000);
+    return new Response("ok");
+  }
+  async alarm() {
+    await this.state.storage.setAlarm(Date.now() + TICK);
+    await remind(this.env).catch((e) => console.error("Напоминания", e.stack || e));
+  }
+}
+function kickReminder(env) {
+  if (!env.REMINDER) return Promise.resolve();
+  return env.REMINDER.get(env.REMINDER.idFromName("main")).fetch("https://reminder/");
+}
 
 // ---------- время ----------
 
@@ -327,7 +348,7 @@ async function ownerPanel(env, onlyUid) {
   return head + parts.join("\n\n");
 }
 
-// ---------- напоминания (cron) ----------
+// ---------- напоминания ----------
 
 async function remind(env) {
   const now = msk();

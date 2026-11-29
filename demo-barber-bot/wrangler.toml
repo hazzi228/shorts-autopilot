@@ -8,9 +8,15 @@ compatibility_date = "2026-10-01"
 [vars]
 OWNER_ID = "8301728829"
 
-# Напоминания клиентам за 2 часа до визита: проверка каждые 15 минут.
-[triggers]
-crons = ["*/15 * * * *"]
+# Напоминания клиентам за 2 часа до визита: будильник Durable Object, проверка каждые 15 минут.
+# (cron не подходит: на бесплатном тарифе их 5 на аккаунт, и все заняты.)
+[[durable_objects.bindings]]
+name = "REMINDER"
+class_name = "Reminder"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Reminder"]
 
 # Записи (id подставляет workflow при выкладке).
 [[kv_namespaces]]
