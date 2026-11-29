@@ -1037,3 +1037,11 @@ RuntimeError: raqm_layout() failed.
 [2026-11-29 14:22:14] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-11-29 14:22:19] Ролик и описание для TikTok отправлены в бот
 [2026-11-29 14:22:19] Готово: 2026-11-29 14-22 fj-bumps.mp4
+[2026-11-29 17:05:28] Собираю ролик: gps-off (Что будет, если все спутники GPS отключатся? 🛰️), осталось сценариев: 2
+[2026-11-29 17:07:22] Ролик собран
+[2026-11-29 17:07:24] Загружен на YouTube: https://youtube.com/shorts/_KxlYL1WXbg
+[2026-11-29 17:07:25] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AupHXd5UmaDgF3_hl9TJYTX"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-11-29 17:07:29] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713641182479550466
+[2026-11-29 17:08:32] TikTok: статус пока не получен (Expecting value: line 1 column 1 (char 0))
+[2026-11-29 17:23:00] Отправлен в черновики TikTok: Что будет, если все спутники GPS отключатся? 🛰️
+[2026-11-29 17:23:00] Готово: 2026-11-29 17-23 gps-off.mp4
