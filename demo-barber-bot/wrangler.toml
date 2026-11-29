@@ -1,0 +1,18 @@
+# Демо-бот онлайн-записи в барбершоп: пример работы для заказчиков.
+# Выкладка: .github/workflows/demo-barber-bot.yml.
+name = "demo-barber-bot"
+main = "worker.js"
+compatibility_date = "2026-10-01"
+
+# Кому приходят уведомления о записях и кто видит полную панель владельца: Telegram ID через запятую.
+[vars]
+OWNER_ID = "8301728829"
+
+# Напоминания клиентам за 2 часа до визита: проверка каждые 15 минут.
+[triggers]
+crons = ["*/15 * * * *"]
+
+# Записи (id подставляет workflow при выкладке).
+[[kv_namespaces]]
+binding = "STATE"
+id = "KV_ID"
