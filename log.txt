@@ -1020,3 +1020,11 @@ RuntimeError: raqm_layout() failed.
 [2026-11-29 08:06:57] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713501735179978775
 [2026-11-29 08:20:45] Отправлен в черновики TikTok: Твой номер угнали. Что будет дальше? 📱
 [2026-11-29 08:20:45] Готово: 2026-11-29 08-20 sim-swap.mp4
+[2026-11-29 11:05:26] Собираю рекламный ролик: ad-entropia-asteroid (Виртуальный астероид продали за 635 тысяч долларов ☄️)
+[2026-11-29 11:06:18] Ролик собран
+[2026-11-29 11:06:20] Загружен на YouTube: https://youtube.com/shorts/0OxzQAQbynU
+[2026-11-29 11:06:21] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AfwEuxpMT_Kl8goYyOaJDrT"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-11-29 11:06:25] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713548041983510550
+[2026-11-29 11:22:03] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-11-29 11:22:08] Ролик и описание для TikTok отправлены в бот
+[2026-11-29 11:22:08] Готово: 2026-11-29 11-22 ad-entropia-asteroid.mp4
