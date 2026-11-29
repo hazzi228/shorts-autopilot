@@ -1028,3 +1028,12 @@ RuntimeError: raqm_layout() failed.
 [2026-11-29 11:22:03] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-11-29 11:22:08] Ролик и описание для TikTok отправлены в бот
 [2026-11-29 11:22:08] Готово: 2026-11-29 11-22 ad-entropia-asteroid.mp4
+[2026-11-29 14:05:26] Собираю ролик: fj-bumps (Посмотри на клавиши F и J. Знаешь, зачем там выступы? ⌨️), осталось сценариев: 3
+[2026-11-29 14:06:30] Ролик собран
+[2026-11-29 14:06:32] Загружен на YouTube: https://youtube.com/shorts/QXqGnUDUgRI
+[2026-11-29 14:06:33] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AH5T5T5JYtqivhsQ5ZvBJ3p"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-11-29 14:06:37] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713594489461377047
+[2026-11-29 14:17:23] TikTok: статус пока не получен (Expecting value: line 1 column 1 (char 0))
+[2026-11-29 14:22:14] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-11-29 14:22:19] Ролик и описание для TikTok отправлены в бот
+[2026-11-29 14:22:19] Готово: 2026-11-29 14-22 fj-bumps.mp4
