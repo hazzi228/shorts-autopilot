@@ -71,6 +71,6 @@ jobs:
           echo
           grep -q '"ok":true' hook.json
           curl -sS "https://api.telegram.org/bot$BOT_TOKEN/setMyCommands" -H "Content-Type: application/json" \
-            -d '{"commands":[{"command":"start","description":"Записаться"},{"command":"my","description":"Мои записи"}]}'
+            -d '{"commands":[{"command":"start","description":"Выбрать демо"},{"command":"my","description":"Мои записи"}]}'
           echo
           echo "Демо-бот записи отвечает: $url" | tee -a "$GITHUB_STEP_SUMMARY"
