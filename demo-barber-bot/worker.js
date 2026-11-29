@@ -10,7 +10,7 @@ const DAY = 24 * 3600;
 const MAX_ACTIVE = 3; // сколько будущих записей может быть у одного человека
 
 const SHOP = {
-  name: "Барбершоп «Бритва»",
+  name: "Demo Barber",
   address: "ул. Примерная, 12 (демо-адрес)",
   phone: "+7 900 000-00-00",
   hours: "ежедневно 10:00–21:00",
@@ -35,6 +35,14 @@ const MONTHS = ["янв", "фев", "мар", "апр", "мая", "июн", "и�
 
 export default {
   async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    if (url.pathname.startsWith("/api/")) {
+      ctx.waitUntil(kickReminder(env).catch(() => {}));
+      return siteApi(request, env, url).catch((e) => {
+        console.error("API", e.stack || e);
+        return json({ ok: false, error: "Что-то пошло не так. Попробуйте ещё раз или запишитесь через Telegram." }, 500);
+      });
+    }
     if (request.method !== "POST") return new Response("Демо-бот записи работает");
     if (request.headers.get("X-Telegram-Bot-Api-Secret-Token") !== (await webhookSecret(env.BOT_TOKEN))) {
       return new Response("forbidden", { status: 403 });
@@ -338,7 +346,7 @@ async function ownerPanel(env, onlyUid) {
     let list = (await dayBookings(env, d.key)).sort((a, b) => a.hour - b.hour);
     if (onlyUid) list = list.filter((b) => b.uid === onlyUid);
     if (i > 1 && !list.length) continue;
-    const lines = list.map((b) => `${hh(b.hour)} · ${masterName(b.master)} · ${svc(b.svc).name} · ${esc(b.name)}${b.phone ? " · " + esc(b.phone) : ""}`);
+    const lines = list.map((b) => `${b.source === "site" ? "🌐 " : ""}${hh(b.hour)} · ${masterName(b.master)} · ${svc(b.svc).name} · ${esc(b.name)}${b.phone ? " · " + esc(b.phone) : ""}`);
     const total = list.reduce((s, b) => s + svc(b.svc).price, 0);
     parts.push(`<b>${d.label}</b> (${list.length} зап., ${total} ₽)\n${lines.join("\n") || "записей нет"}`);
   }
@@ -347,6 +355,85 @@ async function ownerPanel(env, onlyUid) {
     : "👑 <b>Панель владельца</b>\n\n";
   return head + parts.join("\n\n");
 }
+
+// ---------- API для сайта ----------
+// Сайт барбершопа берёт отсюда услуги, мастеров и свободное время, и сюда же отправляет запись.
+// Запись с сайта попадает в то же расписание, что и записи из бота, а владельцу приходит уведомление.
+
+const CORS = {
+  "access-control-allow-origin": "*",
+  "access-control-allow-methods": "GET, POST, OPTIONS",
+  "access-control-allow-headers": "content-type",
+};
+function json(data, status = 200) {
+  return new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json; charset=utf-8", ...CORS } });
+}
+
+async function siteApi(request, env, url) {
+  if (request.method === "OPTIONS") return new Response(null, { headers: CORS });
+  const path = url.pathname.replace(/\/+$/, "");
+
+  if (path === "/api/config" && request.method === "GET") {
+    // «Сегодня» не показываем, если рабочий день уже закончился.
+    const days = nextDays(7).filter((d, i) => i > 0 || msk().getUTCHours() < HOURS[HOURS.length - 1]);
+    return json({ shop: SHOP, services: SERVICES, masters: MASTERS, days, bot: env.BOT_USERNAME || "" });
+  }
+
+  if (path === "/api/slots" && request.method === "GET") {
+    const date = url.searchParams.get("date") || "";
+    const master = url.searchParams.get("master") || "any";
+    if (!nextDays(7).some((d) => d.key === date) || !validMaster(master)) return json({ ok: false, error: "Неверный день" }, 400);
+    return json({ ok: true, hours: freeHours(await dayBookings(env, date), date, master) });
+  }
+
+  if (path === "/api/book" && request.method === "POST") {
+    const body = await request.json().catch(() => ({}));
+    if (body.website) return json({ ok: true }); // ловушка для спам-ботов: людям это поле не видно
+    const name = String(body.name || "").trim().slice(0, 60);
+    const phone = String(body.phone || "").trim().slice(0, 30);
+    const comment = String(body.comment || "").trim().slice(0, 300);
+    const hour = Number(body.hour);
+    const { svc: svcId, master, date } = body;
+    const bad = (error) => json({ ok: false, error }, 400);
+    if (!SERVICES.some((x) => x.id === svcId)) return bad("Выберите услугу");
+    if (!validMaster(master)) return bad("Выберите мастера");
+    if (!nextDays(7).some((d) => d.key === date)) return bad("Выберите день");
+    if (!HOURS.includes(hour)) return bad("Выберите время");
+    if (name.length < 2) return bad("Напишите, как к вам обращаться");
+    const digits = phone.replace(/\D/g, "");
+    if (digits.length < 10 || digits.length > 15) return bad("Проверьте номер телефона");
+
+    // Не больше 5 записей в час с одного адреса, чтобы расписание не забили.
+    // Сайт ходит сюда через прокси Vercel, поэтому настоящий адрес посетителя в x-forwarded-for.
+    const ip = (request.headers.get("x-forwarded-for") || "").split(",")[0].trim() || request.headers.get("cf-connecting-ip") || "unknown";
+    const rl = Number((await env.STATE.get(`rl:${ip}`)) || 0);
+    if (rl >= 5) return json({ ok: false, error: "Слишком много записей подряд. Попробуйте позже." }, 429);
+    await env.STATE.put(`rl:${ip}`, String(rl + 1), { expirationTtl: 3600 });
+
+    const list = await dayBookings(env, date);
+    const masters = freeMasters(list, hour, master);
+    if (!masters.length || !freeHours(list, date, master).includes(hour)) {
+      return json({ ok: false, taken: true, error: "Это время только что заняли. Выберите другое." }, 409);
+    }
+    const booking = {
+      id: Math.random().toString(36).slice(2, 8),
+      uid: 0, chat: null, source: "site",
+      name, username: "", phone, comment,
+      svc: svcId, master: masters[0], hour, reminded: false,
+    };
+    list.push(booking);
+    await saveDay(env, date, list);
+    const b = { ...booking, date };
+    await notifyOwners(env, (m, p) => call(env, m, p), ownerNote("🌐 Запись с сайта", b), 0);
+    return json({
+      ok: true,
+      booking: { service: svc(svcId).name, price: svc(svcId).price, master: masterName(b.master), date: dateLabel(date), time: hh(hour) },
+    });
+  }
+  return json({ ok: false, error: "Не найдено" }, 404);
+}
+
+const validMaster = (id) => id === "any" || MASTERS.some((m) => m.id === id);
 
 // ---------- напоминания ----------
 
@@ -358,7 +445,7 @@ async function remind(env) {
   let changed = false;
   for (const b of list) {
     const left = b.hour * 60 - minutes;
-    if (b.reminded || left <= 0 || left > 120) continue;
+    if (!b.chat || b.reminded || left <= 0 || left > 120) continue;
     await call(env, "sendMessage", {
       chat_id: b.chat,
       parse_mode: "HTML",
@@ -433,7 +520,9 @@ function ownerNote(title, b) {
   const who = esc(b.name) + (b.username ? ` (@${esc(b.username)})` : "");
   return (
     `<b>${title}</b>\n\n👤 ${who}\n📱 ${b.phone ? esc(b.phone) : "номер не оставил"}\n` +
-    `✂️ ${svc(b.svc).name} · ${svc(b.svc).price} ₽\n💈 Мастер: ${masterName(b.master)}\n📅 ${dateLabel(b.date)}, ${hh(b.hour)}`
+    `✂️ ${svc(b.svc).name} · ${svc(b.svc).price} ₽\n💈 Мастер: ${masterName(b.master)}\n📅 ${dateLabel(b.date)}, ${hh(b.hour)}` +
+    (b.comment ? `
+💬 ${esc(b.comment)}` : "")
   );
 }
 
