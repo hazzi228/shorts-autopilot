@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78448",
-  "tg:FreeWorkFeed/4259",
-  "tg:FrWork3/16316",
-  "tg:theyseeku/40333",
-  "tg:freelancce/16691",
   "tg:zakazy_freelance/78449",
   "tg:zakazy_it/359",
   "tg:zakazy_freelance/78450",
@@ -4999,7 +4994,12 @@
   "tg:FrWork3/16433",
   "tg:FreelanceBay/16877",
   "tg:sova_freelance/16878",
-  "tg:FrWork3/16434"
+  "tg:FrWork3/16434",
+  "tg:frilancekomfort/14480",
+  "tg:sova_freelance/16879",
+  "tg:frilancekomfort/14481",
+  "tg:freelancce/16922",
+  "tg:frilancekomfort/14482"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
