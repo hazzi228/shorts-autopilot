@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:onlinevakansii/10788",
-  "tg:FrWork3/16317",
   "tg:zakazy_freelance/78463",
   "tg:program_job/6690",
   "tg:zakazy_freelance/78464",
@@ -4999,7 +4997,9 @@
   "tg:program_job/7015",
   "tg:program_job/7016",
   "tg:freelancce/16930",
-  "tg:program_job/7017"
+  "tg:program_job/7017",
+  "tg:program_job/7018",
+  "tg:program_job/7019"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5376,7 +5376,8 @@
   "32379a239e7838484355f36cf486e8cc",
   "e2ed92319f5fbe97b448533902ecc1f3",
   "cf72ffd6473e460332804ffd0ef4a733",
-  "96dbc94155a66f8eef6e8351397fc6fa"
+  "96dbc94155a66f8eef6e8351397fc6fa",
+  "707c8015d702935e39f37eaf0952080b"
  ],
  "chat_ids": [
   "8301728829"
