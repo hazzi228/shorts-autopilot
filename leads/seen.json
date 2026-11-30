@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78465",
-  "tg:workk_on/19104",
-  "tg:digitaltender/5605",
-  "rss:https://www.fl.ru/projects/5528755/razrabotka-bota-dlya-avtomatizatsii-igryi.html",
   "rss:https://www.fl.ru/projects/5528756/dizayn-kvartiryi.html",
   "rss:https://www.fl.ru/projects/5528757/dizayn-bannera-i-popup-soobscheniya-v-figma.html",
   "rss:https://www.fl.ru/projects/5528759/korotkoe-video-otzyiv-s-ulitsyi-do-lyubogo-ofisa-v-zdanii-moskva.html",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7019",
   "tg:freelancce/16931",
   "tg:FreelanceBay/16882",
-  "tg:sova_freelance/16881"
+  "tg:sova_freelance/16881",
+  "tg:rabotka_zdes/13636",
+  "tg:program_job/7020",
+  "tg:freelancce/16932",
+  "tg:frilancekomfort/14483"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
