@@ -1060,3 +1060,10 @@ RuntimeError: raqm_layout() failed.
 [2026-11-30 11:22:26] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-11-30 11:22:28] Бот не прислал ролик: 404 not found
 [2026-11-30 11:22:28] Готово: 2026-11-30 11-22 ad-steam-fee.mp4
+[2026-11-30 14:05:27] Собираю ролик: bank-call-scam (Тебе звонят «из банка» и просят код. Что будет? 📞), осталось сценариев: 0
+[2026-11-30 14:07:01] Ролик собран
+[2026-11-30 14:07:04] Загружен на YouTube: https://youtube.com/shorts/fdpLFwodzDY
+[2026-11-30 14:07:04] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"Ax3i3hgCnddBgrls_7wTH7u"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-11-30 14:07:08] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713965734141003798
+[2026-11-30 14:19:56] Отправлен в черновики TikTok: Тебе звонят «из банка» и просят код. Что будет? 📞
+[2026-11-30 14:19:56] Готово: 2026-11-30 14-19 bank-call-scam.mp4
