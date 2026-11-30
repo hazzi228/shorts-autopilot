@@ -114,7 +114,8 @@
     "nokia-snake",
     "sim-swap",
     "fj-bumps",
-    "gps-off"
+    "gps-off",
+    "android-name"
   ],
   "ads_done": 29
 }

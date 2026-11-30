@@ -1045,3 +1045,10 @@ RuntimeError: raqm_layout() failed.
 [2026-11-29 17:08:32] TikTok: статус пока не получен (Expecting value: line 1 column 1 (char 0))
 [2026-11-29 17:23:00] Отправлен в черновики TikTok: Что будет, если все спутники GPS отключатся? 🛰️
 [2026-11-29 17:23:00] Готово: 2026-11-29 17-23 gps-off.mp4
+[2026-11-30 08:05:35] Собираю ролик: android-name (Android назвали в честь прозвища одного человека 🤖), осталось сценариев: 1
+[2026-11-30 08:06:43] Ролик собран
+[2026-11-30 08:06:44] Загружен на YouTube: https://youtube.com/shorts/pIJ1OOKIbxc
+[2026-11-30 08:06:45] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"A9I-CRXnPGpylWHs6dj3Juc"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-11-30 08:06:48] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713872824431052822
+[2026-11-30 08:20:42] Отправлен в черновики TikTok: Android назвали в честь прозвища одного человека 🤖
+[2026-11-30 08:20:42] Готово: 2026-11-30 08-20 android-name.mp4
