@@ -1,7 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528756/dizayn-kvartiryi.html",
-  "rss:https://www.fl.ru/projects/5528757/dizayn-bannera-i-popup-soobscheniya-v-figma.html",
   "rss:https://www.fl.ru/projects/5528759/korotkoe-video-otzyiv-s-ulitsyi-do-lyubogo-ofisa-v-zdanii-moskva.html",
   "rss:https://www.fl.ru/projects/5528761/vyipolnenie-montajnyih-i-puskonaladochnyih-rabot-sistemyi-aps-i-soue-na-obyekte.html",
   "rss:https://www.fl.ru/projects/5528763/razrabotat-konstruktsiyu-i-elektroshemu-uvlajnitelya-v-forme-katanyi.html",
@@ -4999,7 +4997,9 @@
   "tg:rabotka_zdes/13636",
   "tg:program_job/7020",
   "tg:freelancce/16932",
-  "tg:frilancekomfort/14483"
+  "tg:frilancekomfort/14483",
+  "tg:FrWork3/16437",
+  "tg:rabotka_zdes/13637"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
