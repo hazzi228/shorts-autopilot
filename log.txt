@@ -1052,3 +1052,11 @@ RuntimeError: raqm_layout() failed.
 [2026-11-30 08:06:48] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713872824431052822
 [2026-11-30 08:20:42] Отправлен в черновики TikTok: Android назвали в честь прозвища одного человека 🤖
 [2026-11-30 08:20:42] Готово: 2026-11-30 08-20 android-name.mp4
+[2026-11-30 11:05:35] Собираю рекламный ролик: ad-steam-fee (Сколько Valve забирает с каждого скина в Steam 🎯)
+[2026-11-30 11:06:51] Ролик собран
+[2026-11-30 11:06:54] Загружен на YouTube: https://youtube.com/shorts/aGKcZZxCfQI
+[2026-11-30 11:06:54] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AFyF6gwj-_bvsHAKQzYo7nh"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-11-30 11:06:57] TikTok: ролик загружен, publish_id v_inbox_file~v2.7713919302713526275
+[2026-11-30 11:22:26] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-11-30 11:22:28] Бот не прислал ролик: 404 not found
+[2026-11-30 11:22:28] Готово: 2026-11-30 11-22 ad-steam-fee.mp4
