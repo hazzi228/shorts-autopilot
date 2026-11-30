@@ -1,10 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528767/seo-prodvijenie-sayta-tematika---turizm.html",
-  "rss:https://www.fl.ru/projects/5528769/vrstka-sayta-po-gotovomu-dizaynu-na-wordpress-9-stranits-acf-pagespeed.html",
-  "tg:zakazy_freelance/78466",
-  "tg:zakazy_freelance/78467",
-  "tg:zakazy_freelance/78468",
   "tg:theyseeku/40338",
   "rss:https://www.fl.ru/projects/5528773/sozdat-zakaz-i-napisat-otzyiv.html",
   "tg:zakazy_freelance/78469",
@@ -4999,7 +4994,12 @@
   "tg:rabotka_zdes/13638",
   "tg:freelancce/16933",
   "tg:FrWork3/16438",
-  "tg:FrWork3/16439"
+  "tg:FrWork3/16439",
+  "tg:freelancce/16934",
+  "tg:program_job/7021",
+  "tg:FreelanceBay/16885",
+  "tg:sova_freelance/16882",
+  "tg:FrWork3/16440"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5377,7 +5377,8 @@
   "e2ed92319f5fbe97b448533902ecc1f3",
   "cf72ffd6473e460332804ffd0ef4a733",
   "96dbc94155a66f8eef6e8351397fc6fa",
-  "707c8015d702935e39f37eaf0952080b"
+  "707c8015d702935e39f37eaf0952080b",
+  "454396b2be4394d9e2f94bf4e8449171"
  ],
  "chat_ids": [
   "8301728829"
