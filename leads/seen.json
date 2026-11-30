@@ -1,11 +1,5 @@
 {
  "ids": [
-  "tg:FreeWorkFeed/4260",
-  "tg:zakazy_freelance/78471",
-  "tg:zakazy_freelance/78472",
-  "tg:zakazy_freelance/78473",
-  "rss:https://www.fl.ru/projects/5528778/obnovlenie-dizayna-sayta.html",
-  "rss:https://www.fl.ru/projects/5528779/verstka-maketov-dlya-tipografii.html",
   "tg:FreelanceBay/16753",
   "tg:webfrl/3194",
   "tg:zakazy_freelance/78474",
@@ -4999,7 +4993,13 @@
   "tg:freelancce/16935",
   "tg:rabotka_zdes/13640",
   "tg:sova_freelance/16885",
-  "tg:freelancce/16936"
+  "tg:freelancce/16936",
+  "tg:FrWork3/16441",
+  "tg:FrWork3/16442",
+  "tg:frilancekomfort/14484",
+  "tg:FreelanceBay/16886",
+  "tg:freelancce/16937",
+  "tg:frilancekomfort/14485"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
