@@ -1,0 +1,40 @@
+name: Cartoon voice
+
+# Озвучка длинного мультфильма (cartoon/lines.json). Результат — ветка cartoon-voice (папка voice/).
+on:
+  push:
+    branches: [claude/project-thread-imx5rp]
+    paths: [cartoon/lines.json, tools/cartoon_tts.py, .github/workflows/cartoon-voice.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: cartoon-voice
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests numpy
+      - name: Готовая озвучка из ветки cartoon-voice
+        run: |
+          git fetch origin cartoon-voice && git checkout origin/cartoon-voice -- voice || echo "ещё нет"
+      - run: python -u tools/cartoon_tts.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Сохранить в ветку cartoon-voice
+        run: |
+          cp -r voice /tmp/voice
+          git config user.name "shorts-autopilot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -q --orphan cartoon-voice
+          git rm -rqf --cached .
+          rm -rf voice && cp -r /tmp/voice voice
+          git add voice
+          git commit -qm "Озвучка мультфильма" && git push -f origin cartoon-voice
