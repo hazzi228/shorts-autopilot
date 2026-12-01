@@ -5,7 +5,7 @@
 и повторно не запрашиваются, поэтому при ошибке лимита workflow можно просто перезапустить.
 Результат: voice/<id>.wav (24 кГц, моно) и voice/voice.json {id: {"dur": сек}}.
 """
-import base64, hashlib, json, os, subprocess, sys, time, wave
+import base64, hashlib, json, os, shutil, subprocess, sys, time, wave
 import numpy as np
 import requests
 
@@ -16,6 +16,10 @@ MODELS = ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"]
 OUT = "voice"
 SR = 24000
 MAXC = int(os.environ.get("CARTOON_GROUP", "1200"))
+FFMPEG = shutil.which("ffmpeg")
+if not FFMPEG:
+    import imageio_ffmpeg
+    FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 
 
 def groups(lines):
@@ -131,7 +135,14 @@ def main():
             continue
         text = "\n\n".join(l["text"] for l in grp)
         print("Группа %d: %d реплик, %d символов" % (gi, len(grp), len(text)))
-        pcm, model = gemini(text)
+        rawp = os.path.join(OUT, "raw", h + ".pcm")
+        if os.path.exists(rawp):
+            pcm, model = open(rawp, "rb").read(), "кэш"
+        else:
+            pcm, model = gemini(text)
+            if pcm:
+                os.makedirs(os.path.dirname(rawp), exist_ok=True)
+                open(rawp, "wb").write(pcm)
         if not pcm:
             print("  не получилось, пропускаю (перезапусти позже)")
             failed += 1
@@ -139,7 +150,7 @@ def main():
         raw = "/tmp/g.wav"
         with wave.open(raw, "wb") as wf:
             wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR); wf.writeframes(pcm)
-        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", raw, "-af", "atempo=%s,highpass=f=60" % TEMPO,
+        subprocess.run([FFMPEG, "-loglevel", "error", "-y", "-i", raw, "-af", "atempo=%s,highpass=f=60" % TEMPO,
                         "-ar", str(SR), "-ac", "1", "/tmp/gf.wav"], check=True)
         with wave.open("/tmp/gf.wav", "rb") as wf:
             a = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768

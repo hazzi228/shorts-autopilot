@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - run: pip install requests numpy
+      - run: pip install requests numpy imageio-ffmpeg
       - name: Готовая озвучка из ветки cartoon-voice
         run: |
           git fetch origin cartoon-voice && git checkout origin/cartoon-voice -- voice || echo "ещё нет"
