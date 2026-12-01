@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78489",
-  "tg:zakazy_it/361",
-  "tg:zakazy_freelance/78490",
   "tg:zakazy_freelance/78491",
   "rss:https://www.fl.ru/projects/5528787/razrabotka-proekta-eom.html",
   "tg:zakazy_freelance/78492",
@@ -4999,7 +4996,10 @@
   "tg:FrWork3/16446",
   "tg:freelancce/16942",
   "tg:program_job/7031",
-  "tg:freelancce/16943"
+  "tg:freelancce/16943",
+  "tg:program_job/7032",
+  "tg:frilancekomfort/14487",
+  "tg:frilancekomfort/14488"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
