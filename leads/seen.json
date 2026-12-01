@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78497",
-  "rss:https://www.fl.ru/projects/5528784/oblojka-dlya-profilya-frilansera-na-flru-pk-1940400--mobilnaya-900300.html",
-  "rss:https://www.fl.ru/projects/5528780/ostavit-otzyiv-na-kartah-.html",
   "rss:https://www.fl.ru/projects/5528785/illyustratsiya-dlya-postelnogo-belya-.html",
   "rss:https://www.fl.ru/projects/5528782/razrabotka-logotipa-znaka-bukva-g-v-schite--maket-shilda-100h50-mm-pod-lazernuyu-gravirovku.html",
   "rss:https://www.fl.ru/projects/5528792/razmetka-izobrajeniy-i-video-segmentatsiya-obyektov-i-kartyi-glubinyi.html",
@@ -4999,7 +4996,10 @@
   "tg:program_job/7033",
   "tg:freelancce/16944",
   "tg:frilancekomfort/14491",
-  "tg:frilancekomfort/14492"
+  "tg:frilancekomfort/14492",
+  "tg:sova_freelance/16889",
+  "tg:FreelanceBay/16891",
+  "tg:sova_freelance/16890"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
