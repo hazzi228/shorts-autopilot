@@ -1083,3 +1083,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-01 11:21:48] Готово: 2026-12-01 11-21 ad-diablo-auction.mp4
 [2026-12-01 14:05:33] Сценарии закончились. Попроси Claude сделать новую пачку и положить scenarios.json в эту папку.
 [2026-12-01 15:05:30] Сценарии закончились. Попроси Claude сделать новую пачку и положить scenarios.json в эту папку.
+[2026-12-01 16:05:36] Собираю ролик: incognito-mode (Ты в режиме инкогнито. Кто видит, что ты смотришь? 🕵️), осталось сценариев: 11
+[2026-12-01 16:07:11] Ролик собран
+[2026-12-01 16:07:13] Загружен на YouTube: https://youtube.com/shorts/7NK6qKklQ4M
+[2026-12-01 16:07:14] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AH_Hb5CS3jGcHXWTyjsFX3I"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-12-01 16:07:18] TikTok: ролик загружен, publish_id v_inbox_file~v2.7714367790832257047
+[2026-12-01 16:22:55] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-01 16:22:56] Бот не прислал ролик: 404 not found
+[2026-12-01 16:22:56] Готово: 2026-12-01 16-22 incognito-mode.mp4
