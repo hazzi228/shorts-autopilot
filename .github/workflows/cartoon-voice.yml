@@ -28,7 +28,15 @@ jobs:
       - run: python -u tools/cartoon_tts.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Копия озвучки в артефакты запуска
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cartoon-voice
+          path: voice
+          if-no-files-found: ignore
       - name: Сохранить в ветку cartoon-voice
+        if: always()
         run: |
           cp -r voice /tmp/voice
           git config user.name "shorts-autopilot"
@@ -36,5 +44,5 @@ jobs:
           git checkout -q --orphan cartoon-voice
           git rm -rqf --cached .
           rm -rf voice && cp -r /tmp/voice voice
-          git add voice
-          git commit -qm "Озвучка мультфильма" && git push -f origin cartoon-voice
+          git add -f voice
+          [ -d /tmp/voice ] && git commit -qm "Озвучка мультфильма" && git push -f origin cartoon-voice || true
