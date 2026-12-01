@@ -1091,3 +1091,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-01 16:22:55] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-01 16:22:56] Бот не прислал ролик: 404 not found
 [2026-12-01 16:22:56] Готово: 2026-12-01 16-22 incognito-mode.mp4
+[2026-12-01 17:05:56] Собираю ролик: public-wifi (Ты подключился к бесплатному Wi-Fi в кафе. Что может пойти не так? ☕), осталось сценариев: 10
+[2026-12-01 17:07:07] Ролик собран
+[2026-12-01 17:07:09] Загружен на YouTube: https://youtube.com/shorts/f35zHfYJg1w
+[2026-12-01 17:07:10] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AzNkVowPRnjN_GI4j9O_QJ4"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-12-01 17:07:13] TikTok: ролик загружен, publish_id v_inbox_file~v2.7714383265234339862
+[2026-12-01 17:22:49] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-01 17:22:55] Ролик и описание для TikTok отправлены в бот
+[2026-12-01 17:22:55] Готово: 2026-12-01 17-22 public-wifi.mp4

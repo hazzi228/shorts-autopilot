@@ -117,7 +117,8 @@
     "gps-off",
     "android-name",
     "bank-call-scam",
-    "incognito-mode"
+    "incognito-mode",
+    "public-wifi"
   ],
   "ads_done": 31
 }
