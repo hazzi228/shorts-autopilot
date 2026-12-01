@@ -1,0 +1,36 @@
+{
+ "0be08676ffb4": {
+  "model": "gemini-3.8-flash-tts",
+  "odd": []
+ },
+ "e51086766527": {
+  "model": "gemini-3.8-flash-tts",
+  "odd": []
+ },
+ "16e6b3f707d3": {
+  "model": "gemini-3.8-flash-tts",
+  "odd": []
+ },
+ "39808f227be6": {
+  "model": "gemini-2.5-flash-preview-tts",
+  "odd": []
+ },
+ "24daaff72432": {
+  "model": "gemini-3.8-flash-tts",
+  "odd": [
+   "b14_0"
+  ]
+ },
+ "36b8b3a0e87c": {
+  "model": "gemini-3.8-flash-tts",
+  "odd": [
+   "b16_3",
+   "b16_6",
+   "b17_0"
+  ]
+ },
+ "7857b2d9309e": {
+  "model": "gemini-2.5-flash-preview-tts",
+  "odd": []
+ }
+}
