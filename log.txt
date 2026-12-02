@@ -1107,3 +1107,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-02 08:22:21] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-02 08:22:25] Ролик и описание для TikTok отправлены в бот
 [2026-12-02 08:22:25] Готово: 2026-12-02 08-22 ctrl-c-tesler.mp4
+[2026-12-02 11:05:32] Собираю рекламный ролик: ad-eve-battle (В этой игре одна битва стоила 300 тысяч долларов 🚀)
+[2026-12-02 11:06:51] Ролик собран
+[2026-12-02 11:06:52] Загружен на YouTube: https://youtube.com/shorts/Ixb1NhKZTiE
+[2026-12-02 11:06:53] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"Aj7QTzrA8ZFQIi0a6UYEk0P"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-12-02 11:06:57] TikTok: ролик загружен, publish_id v_inbox_file~v2.7714661508516530198
+[2026-12-02 11:22:33] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-02 11:22:39] Ролик и описание для TikTok отправлены в бот
+[2026-12-02 11:22:39] Готово: 2026-12-02 11-22 ad-eve-battle.mp4
