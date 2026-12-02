@@ -1,11 +1,5 @@
 {
  "ids": [
-  "tg:program_job/6696",
-  "tg:zakazy_freelance/78640",
-  "tg:zakazy_freelance/78641",
-  "tg:zakazy_freelance/78642",
-  "tg:zakazy_freelance/78643",
-  "tg:zakazy_freelance/78644",
   "rss:https://www.fl.ru/projects/5528797/razrabotka-infografiki-dlya-razdvijnyih-okon-slaydors.html",
   "rss:https://www.fl.ru/projects/5528808/moushn-animatsiya-unichtojeniya-soobscheniy.html",
   "rss:https://www.fl.ru/projects/5528809/promo-rolik-s-ii-dlya-premialnogo-tovara-nisha-remont.html",
@@ -4999,7 +4993,13 @@
   "tg:program_job/7059",
   "tg:program_job/7060",
   "tg:program_job/7061",
-  "tg:freelancce/16961"
+  "tg:freelancce/16961",
+  "tg:frilancekomfort/14500",
+  "tg:program_job/7062",
+  "tg:freelancce/16962",
+  "tg:program_job/7063",
+  "tg:program_job/7064",
+  "tg:program_job/7065"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
