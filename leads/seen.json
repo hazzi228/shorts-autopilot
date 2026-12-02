@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:FreelanceBay/16754",
-  "rss:https://www.fl.ru/projects/5528815/sdelat-interernuyu-podachu-myagkoy-mebeli-i-sdelat-3d-modeli.html",
-  "rss:https://www.fl.ru/projects/5528816/taynyiy-pokupatel---proverka-narujnoy-reklamyi-v-aptekah-rostova.html",
-  "rss:https://www.fl.ru/projects/5528814/sdelat-odnostranichnyiy-sayt-v-tilde.html",
-  "rss:https://www.fl.ru/projects/5528813/proekt-raskroya-i-prisadki.html",
   "rss:https://www.fl.ru/projects/5528794/smontirovat-vertikalnoe-video-prodoljitelnostyu-15-sekund-.html",
   "tg:zakazy_freelance/78645",
   "rss:https://www.fl.ru/projects/5528796/zapisat-videorolik-s-pozitivnyim-otzyivom-o-pytine-.html",
@@ -4999,7 +4994,12 @@
   "tg:frilancekomfort/14501",
   "tg:program_job/7068",
   "tg:FrWork3/16453",
-  "tg:FreelanceBay/16900"
+  "tg:FreelanceBay/16900",
+  "tg:program_job/7069",
+  "tg:freelancce/16963",
+  "tg:FrWork3/16454",
+  "tg:sova_freelance/16900",
+  "tg:sova_freelance/16901"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
