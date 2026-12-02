@@ -1099,3 +1099,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-01 17:22:49] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-01 17:22:55] Ролик и описание для TikTok отправлены в бот
 [2026-12-01 17:22:55] Готово: 2026-12-01 17-22 public-wifi.mp4
+[2026-12-02 08:05:28] Собираю ролик: ctrl-c-tesler (Кто придумал «Копировать» и «Вставить»? ✂️), осталось сценариев: 9
+[2026-12-02 08:06:48] Ролик собран
+[2026-12-02 08:06:49] Загружен на YouTube: https://youtube.com/shorts/btuoxEQti1M
+[2026-12-02 08:06:50] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AA5hO5p9s7B4OQgtAK4c_bU"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-12-02 08:06:53] TikTok: ролик загружен, publish_id v_inbox_file~v2.7714614902333245462
+[2026-12-02 08:22:21] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-02 08:22:25] Ролик и описание для TikTok отправлены в бот
+[2026-12-02 08:22:25] Готово: 2026-12-02 08-22 ctrl-c-tesler.mp4
