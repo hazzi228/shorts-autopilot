@@ -11,6 +11,8 @@ os.chdir(S)
 CONFIG = os.path.join(S, "config.json")
 SCEN = os.path.join(S, "scenarios.json")
 ADS = os.path.join(S, "ads.json")  # рекламные ролики для слота 14:00, идут по кругу
+SERIES = os.path.join(S, "series.json")  # готовые нарезки длинного мультфильма для слота 17:00, по порядку, один раз
+SERIES_BRANCH = "series"  # ветка, где лежат сами mp4 нарезок (в main их нет, чтобы не раздувать каждый checkout)
 STATE = os.path.join(S, "state.json")
 TOKEN = os.path.join(S, "token.json")
 LOG = os.path.join(S, "log.txt")
@@ -136,6 +138,17 @@ def write_descriptions(out_dir, sc, fname, video_id, err):
         f.write("\n".join(lines))
 
 
+def fetch_series_video(part, dest):
+    """Достаёт mp4 части из ветки series (git fetch только нужной ветки, глубина 1)."""
+    import subprocess
+    subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", SERIES_BRANCH], check=True, cwd=S)
+    data = subprocess.run(["git", "show", "FETCH_HEAD:" + part["file"]], check=True, capture_output=True, cwd=S).stdout
+    if len(data) < 100000:
+        raise RuntimeError("В ветке %s нет файла %s" % (SERIES_BRANCH, part["file"]))
+    with open(dest, "wb") as f:
+        f.write(data)
+
+
 def pid_alive(pid):
     """Жив ли процесс (если окно закрыли крестиком, lock-файл остаётся, а процесса уже нет)."""
     if os.name == "nt":
@@ -157,6 +170,7 @@ def pid_alive(pid):
 
 SLOTS_MSK = [11, 14, 17, 20]  # во сколько по Москве выходят ролики (выбрано по статистике YouTube 2026-11-17: зрители активнее всего 12–21)
 AD_SLOT_MSK = 14             # в этот слот выходит реклама бота для продавцов Playerok (ads.json), в остальные факты
+SERIES_SLOT_MSK = 17         # пока в series.json есть невыпущенные части, в этот слот выходит часть вместо факта
 SLOT_WINDOW_H = 3            # если GitHub опоздал, ролик всё равно выходит в течение 3 часов после слота
 
 
@@ -226,7 +240,12 @@ def main():
         ads = load_json(ADS, [])
         is_ad = bool(ads) and ("--ad" in sys.argv or ("--fact" not in sys.argv and current_slot()[0] == AD_SLOT_MSK))
         todo = [s for s in scenarios if s["id"] not in state["used"]]
-        if is_ad:
+        series_todo = [p for p in load_json(SERIES, []) if p["id"] not in state.get("series_done", [])]
+        is_series = (not is_ad) and bool(series_todo) and ("--series" in sys.argv or ("--fact" not in sys.argv and current_slot()[0] == SERIES_SLOT_MSK))
+        if is_series:
+            sc = series_todo[0]
+            log("Выпускаю часть мультфильма: %s (%s), осталось частей после неё: %d" % (sc["id"], sc["yt_title"], len(series_todo) - 1))
+        elif is_ad:
             sc = ads[state.get("ads_done", 0) % len(ads)]
             log("Собираю рекламный ролик: %s (%s)" % (sc["id"], sc["yt_title"]))
         elif not todo:
@@ -236,13 +255,17 @@ def main():
             sc = todo[0]
             log("Собираю ролик: %s (%s), осталось сценариев: %d" % (sc["id"], sc["yt_title"], len(todo) - 1))
 
-        import engine
         work = os.path.join(S, "work")
         shutil.rmtree(work, ignore_errors=True)
         tmp_video = os.path.join(work, "video.mp4")
         os.makedirs(work, exist_ok=True)
-        engine.build(sc, tmp_video, work)
-        log("Ролик собран")
+        if is_series:
+            fetch_series_video(sc, tmp_video)
+            log("Часть взята из ветки %s: %s" % (SERIES_BRANCH, sc["file"]))
+        else:
+            import engine
+            engine.build(sc, tmp_video, work)
+            log("Ролик собран")
 
         video_id, err = None, None
         if not no_upload and cfg.get("upload", True):
@@ -282,7 +305,11 @@ def main():
 
         # если загрузка не удалась, сценарий не помечаем: в следующий запуск попробуем снова
         if not no_upload and (video_id or not cfg.get("upload", True)):
-            if is_ad:
+            if is_series:
+                state.setdefault("series_done", []).append(sc["id"])
+                if len(series_todo) == 1:
+                    log("Нарезки мультфильма закончились: слот 17:00 снова с фактами. Пора делать новое длинное видео.")
+            elif is_ad:
                 state["ads_done"] = state.get("ads_done", 0) + 1
             else:
                 state["used"].append(sc["id"])
