@@ -121,5 +121,8 @@
     "public-wifi",
     "ctrl-c-tesler"
   ],
-  "ads_done": 32
+  "ads_done": 32,
+  "series_done": [
+    "internet-1"
+  ]
 }

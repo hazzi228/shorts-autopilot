@@ -1115,3 +1115,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-02 11:22:33] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-02 11:22:39] Ролик и описание для TikTok отправлены в бот
 [2026-12-02 11:22:39] Готово: 2026-12-02 11-22 ad-eve-battle.mp4
+[2026-12-02 14:05:34] Выпускаю часть мультфильма: internet-1 (Что если интернет отключат на ГОД? (часть 1)), осталось частей после неё: 6
+[2026-12-02 14:05:38] Часть взята из ветки series: series/internet-1.mp4
+[2026-12-02 14:05:40] Загружен на YouTube: https://youtube.com/shorts/DwOqIIzie_A
+[2026-12-02 14:05:41] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"A6XT4_aYzQr2Xrz9eEfL-tm"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-12-02 14:05:45] TikTok: ролик загружен, publish_id v_inbox_file~v2.7714707518089857047
+[2026-12-02 14:21:19] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-02 14:21:22] Бот не прислал ролик: 404 not found
+[2026-12-02 14:21:22] Готово: 2026-12-02 14-21 internet-1.mp4
