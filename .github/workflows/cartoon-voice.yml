@@ -3,7 +3,7 @@ name: Cartoon voice
 # Озвучка длинного мультфильма (cartoon/lines.json). Результат — ветка cartoon-voice (папка voice/).
 on:
   push:
-    branches: [claude/project-thread-imx5rp]
+    branches: ['claude/**']
     paths: [cartoon/lines.json, tools/cartoon_tts.py, .github/workflows/cartoon-voice.yml]
   workflow_dispatch:
 
