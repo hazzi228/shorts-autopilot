@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78531",
-  "rss:https://www.fl.ru/projects/5528800/litsenziya-bitriks-malyiy-biznes.html",
-  "tg:zakazy_freelance/78532",
   "tg:zakazy_freelance/78533",
   "tg:zakazy_freelance/78534",
   "tg:zakazy_freelance/78535",
@@ -4999,7 +4996,10 @@
   "tg:program_job/7049",
   "tg:freelancce/16955",
   "tg:program_job/7050",
-  "tg:freelancce/16956"
+  "tg:freelancce/16956",
+  "tg:program_job/7051",
+  "tg:frilancekomfort/14497",
+  "tg:FreelanceBay/16896"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
