@@ -1,12 +1,5 @@
 {
  "ids": [
-  "tg:program_job/6693",
-  "tg:zakazy_freelance/78537",
-  "tg:program_job/6694",
-  "rss:https://www.fl.ru/projects/5528804/prisposoblenie-3d-kajdaya-chast-prisposobleniya-otdelnaya-3d-model-sdelat-sborku-.html",
-  "rss:https://www.fl.ru/projects/5528803/razrabotki-agregatora-zarubejnogo-obrazovaniya.html",
-  "rss:https://www.fl.ru/projects/5528801/oblojka-dlya-treka-v-stile-knig-ujastiki-r-l-stayna.html",
-  "rss:https://www.fl.ru/projects/5528807/sdelat-dizayn-prezentatsii.html",
   "tg:program_job/6695",
   "tg:zakazy_freelance/78628",
   "tg:zakazy_freelance/78629",
@@ -4999,7 +4992,14 @@
   "tg:freelancce/16957",
   "tg:program_job/7052",
   "tg:sova_freelance/16897",
-  "tg:FreelanceBay/16898"
+  "tg:FreelanceBay/16898",
+  "tg:FrWork3/16451",
+  "tg:sova_freelance/16898",
+  "tg:freelancce/16958",
+  "tg:frilancekomfort/14498",
+  "tg:frilancekomfort/14499",
+  "tg:program_job/7053",
+  "tg:program_job/7054"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5380,7 +5380,8 @@
   "707c8015d702935e39f37eaf0952080b",
   "454396b2be4394d9e2f94bf4e8449171",
   "071e0c56d2b8169f099c1e6a6c157ce4",
-  "67df345083748805d081752882c825e9"
+  "67df345083748805d081752882c825e9",
+  "3f66c3326c11c8c77b45cec57838ecb0"
  ],
  "chat_ids": [
   "8301728829"
