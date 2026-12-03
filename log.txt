@@ -1138,3 +1138,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-03 08:06:54] TikTok: ролик загружен, publish_id v_inbox_file~v2.7714986054759188503
 [2026-12-03 08:21:10] Отправлен в черновики TikTok: Уронил телефон в воду и положил в рис? Вот что будет 🍚
 [2026-12-03 08:21:10] Готово: 2026-12-03 08-21 phone-in-rice.mp4
+[2026-12-03 11:05:40] Собираю рекламный ролик: ad-second-life (Первый миллионер, который заработал внутри игры 🏰)
+[2026-12-03 11:06:42] Ролик собран
+[2026-12-03 11:06:45] Загружен на YouTube: https://youtube.com/shorts/7qF8r1aRThI
+[2026-12-03 11:06:45] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"A1DQFRFClS1v8J-VE0ncdu5"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-12-03 11:06:54] Ролик и описание для TikTok отправлены в бот
+[2026-12-03 11:06:54] Ошибка отправки в TikTok: TikTok: загрузка файла не прошла (404): null
+[2026-12-03 11:06:54] Готово: 2026-12-03 11-06 ad-second-life.mp4
