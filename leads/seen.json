@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78676",
-  "rss:https://www.fl.ru/projects/5528827/lending-na-insales.html",
   "rss:https://www.fl.ru/projects/5528828/razblokirovka-dlc.html",
   "tg:theyseeku/40351",
   "rss:https://www.fl.ru/projects/5528829/nujno-perevesti-3-prezentatsii-s-angliyskogo-na-russkiy-yazyik.html",
@@ -4999,7 +4997,9 @@
   "tg:freelancce/16976",
   "tg:freelancce/16977",
   "tg:program_job/7087",
-  "tg:FrWork3/16460"
+  "tg:FrWork3/16460",
+  "tg:FreelanceBay/16906",
+  "tg:freelancce/16978"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
