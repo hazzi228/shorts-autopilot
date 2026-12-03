@@ -1145,3 +1145,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-03 11:06:54] Ролик и описание для TikTok отправлены в бот
 [2026-12-03 11:06:54] Ошибка отправки в TikTok: TikTok: загрузка файла не прошла (404): null
 [2026-12-03 11:06:54] Готово: 2026-12-03 11-06 ad-second-life.mp4
+[2026-12-03 14:05:34] Выпускаю часть мультфильма: internet-2 (Зачем переписывать номера на бумагу? (часть 2)), осталось частей после неё: 5
+[2026-12-03 14:05:38] Часть взята из ветки series: series/internet-2.mp4
+[2026-12-03 14:05:40] Загружен на YouTube: https://youtube.com/shorts/h1RQEW2Pt3E
+[2026-12-03 14:05:41] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"A-P5XQjwVUT_dxnj67ufMY9"}}; страницы: {'error': {'message': 'API access blocked.', 'type': 'OAuthException', 'code': 200, 'error_subcode':
+[2026-12-03 14:05:45] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715078623874730006
+[2026-12-03 14:21:16] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-03 14:21:18] Бот не прислал ролик: 404 not found
+[2026-12-03 14:21:18] Готово: 2026-12-03 14-21 internet-2.mp4
