@@ -1,8 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528822/ostavit-otlichnyiy-otzyiv-magazinu-v-internete.html",
-  "rss:https://www.fl.ru/projects/5528824/po-dwg-proektu--sdelat-v-sketchup-uproschnnuyu-3d-model-.html",
-  "rss:https://www.fl.ru/projects/5528823/posevyi-v-telegram-i-max-dlya-b2b-servisa-pilot-s-markirovkoy-erid.html",
   "rss:https://www.fl.ru/projects/5528825/sdelat-4-bannera-dlya-glavnoy-stranitsyi-sayta.html",
   "tg:sova_freelance/16739",
   "tg:zakazy_freelance/78675",
@@ -4999,7 +4996,10 @@
   "tg:freelancce/16975",
   "tg:program_job/7085",
   "tg:FreelanceBay/16905",
-  "tg:sova_freelance/16906"
+  "tg:sova_freelance/16906",
+  "tg:frilancekomfort/14509",
+  "tg:program_job/7086",
+  "tg:freelancce/16976"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
