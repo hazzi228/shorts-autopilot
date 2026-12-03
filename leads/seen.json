@@ -1,15 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528828/razblokirovka-dlc.html",
-  "tg:theyseeku/40351",
-  "rss:https://www.fl.ru/projects/5528829/nujno-perevesti-3-prezentatsii-s-angliyskogo-na-russkiy-yazyik.html",
-  "tg:zakazy_freelance/78677",
-  "tg:zakazy_freelance/78678",
-  "rss:https://www.fl.ru/projects/5528830/ischem-konsultanta-po-codex-dlya-komandyi.html",
-  "tg:zakazy_freelance/78679",
-  "rss:https://www.fl.ru/projects/5528831/vyipolnit-ekologicheskie-izyiskaniya-v-gorel.html",
-  "rss:https://www.fl.ru/projects/5528832/nujno-otredaktirovat-foto-dlya-sayta.html",
-  "rss:https://www.fl.ru/projects/5528833/otfotoshopit-foto.html",
   "tg:zakazy_freelance/78680",
   "rss:https://www.fl.ru/projects/5528835/nastroit-kanal-na-yutube.html",
   "tg:zakazy_freelance/78681",
@@ -4999,7 +4989,17 @@
   "tg:program_job/7087",
   "tg:FrWork3/16460",
   "tg:FreelanceBay/16906",
-  "tg:freelancce/16978"
+  "tg:freelancce/16978",
+  "tg:program_job/7088",
+  "tg:program_job/7089",
+  "tg:program_job/7090",
+  "tg:program_job/7091",
+  "tg:program_job/7092",
+  "tg:program_job/7093",
+  "tg:freelancce/16979",
+  "tg:FrWork3/16461",
+  "tg:program_job/7094",
+  "tg:program_job/7095"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5389,7 +5389,8 @@
   "3b54c3eea82d714d04f734e2ebce5694",
   "eca19a901423e57973b5e9d5a204e16e",
   "01af5464126e9b38104d919c843857d0",
-  "4ac8721a5a93bceb68a82de975d77083"
+  "4ac8721a5a93bceb68a82de975d77083",
+  "37fdf6c5674f4dd426a3033830a1a6f0"
  ],
  "chat_ids": [
   "8301728829"
