@@ -1161,3 +1161,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-03 17:22:36] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-03 17:22:41] Ролик и описание для TikTok отправлены в бот
 [2026-12-03 17:22:41] Готово: 2026-12-03 17-22 cold-battery.mp4
+[2026-12-04 08:05:27] Собираю ролик: year-2038 (Что случится с компьютерами 19 января 2038 года? ⏰), осталось сценариев: 5
+[2026-12-04 08:06:24] Ролик собран
+[2026-12-04 08:06:26] Загружен на YouTube: https://youtube.com/shorts/N7b7E9rGRmc
+[2026-12-04 08:06:26] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AyBDTJgvqwvzKlh9-XJYtHv"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-04 08:06:30] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715357116101806102
+[2026-12-04 08:20:25] Отправлен в черновики TikTok: Что случится с компьютерами 19 января 2038 года? ⏰
+[2026-12-04 08:20:25] Готово: 2026-12-04 08-20 year-2038.mp4
