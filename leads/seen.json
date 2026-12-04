@@ -1,6 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528861/trebuetsya-konsultatsiya-yurista-kurskaya-oblast.html",
   "tg:zakazy_freelance/78714",
   "tg:zakazy_freelance/78715",
   "rss:https://www.fl.ru/projects/5528865/razrabotka-shemyi-i-trassirovka-4-sloynoy-platyi-pod-esp32-p4-easyeda-gerber--bom--cpl-dlya-jlcpcb.html",
@@ -4999,7 +4998,8 @@
   "tg:rabotka_zdes/13643",
   "tg:program_job/7128",
   "tg:freelancce/16995",
-  "tg:frilancekomfort/14516"
+  "tg:frilancekomfort/14516",
+  "tg:program_job/7129"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
