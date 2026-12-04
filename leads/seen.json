@@ -1,9 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528845/trebuetsya-seo-spetsialist-dlya-prodvijeniya-b2b-sayta-ot-6-mesyatsev.html",
-  "tg:zakazy_freelance/78694",
-  "tg:sova_freelance/16740",
-  "tg:zakazy_freelance/78695",
   "tg:rabotka_zdes/13615",
   "tg:freegolup/4475",
   "tg:zakazy_freelance/78696",
@@ -4999,7 +4995,11 @@
   "tg:FreelanceBay/16911",
   "tg:sova_freelance/16908",
   "tg:freelancce/16986",
-  "tg:program_job/7107"
+  "tg:program_job/7107",
+  "tg:FrWork3/16464",
+  "tg:program_job/7109",
+  "tg:FreelanceBay/16912",
+  "tg:freelancce/16987"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5390,7 +5390,8 @@
   "eca19a901423e57973b5e9d5a204e16e",
   "01af5464126e9b38104d919c843857d0",
   "4ac8721a5a93bceb68a82de975d77083",
-  "37fdf6c5674f4dd426a3033830a1a6f0"
+  "37fdf6c5674f4dd426a3033830a1a6f0",
+  "42b44a56724da9344c60f5e6e9c967dd"
  ],
  "chat_ids": [
   "8301728829"
