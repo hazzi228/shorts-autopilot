@@ -1168,3 +1168,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-04 08:06:30] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715357116101806102
 [2026-12-04 08:20:25] Отправлен в черновики TikTok: Что случится с компьютерами 19 января 2038 года? ⏰
 [2026-12-04 08:20:25] Готово: 2026-12-04 08-20 year-2038.mp4
+[2026-12-04 11:05:46] Собираю рекламный ролик: ad-entropia-asteroid (Виртуальный астероид продали за 635 тысяч долларов ☄️)
+[2026-12-04 11:06:45] Ролик собран
+[2026-12-04 11:06:47] Загружен на YouTube: https://youtube.com/shorts/hwP-cZ-v2H0
+[2026-12-04 11:06:48] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AbsGggVG7h33XOtiONgAaZw"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-04 11:06:51] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715403635693815830
+[2026-12-04 11:18:40] Отправлен в черновики TikTok: Виртуальный астероид продали за 635 тысяч долларов ☄️
+[2026-12-04 11:18:40] Готово: 2026-12-04 11-18 ad-entropia-asteroid.mp4
