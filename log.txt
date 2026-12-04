@@ -1175,3 +1175,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-04 11:06:51] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715403635693815830
 [2026-12-04 11:18:40] Отправлен в черновики TikTok: Виртуальный астероид продали за 635 тысяч долларов ☄️
 [2026-12-04 11:18:40] Готово: 2026-12-04 11-18 ad-entropia-asteroid.mp4
+[2026-12-04 14:05:30] Выпускаю часть мультфильма: internet-3 (Купил «интернет» у метро за 15 тысяч (часть 3)), осталось частей после неё: 4
+[2026-12-04 14:05:34] Часть взята из ветки series: series/internet-3.mp4
+[2026-12-04 14:05:36] Загружен на YouTube: https://youtube.com/shorts/g0t50tefH3I
+[2026-12-04 14:05:36] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"Au79TY5k7JutOfY7fdoKp0S"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-04 14:05:40] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715449718901327894
+[2026-12-04 14:21:16] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-04 14:21:19] Бот не прислал ролик: 404 not found
+[2026-12-04 14:21:19] Готово: 2026-12-04 14-21 internet-3.mp4
