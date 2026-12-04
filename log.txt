@@ -1183,3 +1183,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-04 14:21:16] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-04 14:21:19] Бот не прислал ролик: 404 not found
 [2026-12-04 14:21:19] Готово: 2026-12-04 14-21 internet-3.mp4
+[2026-12-04 17:01:51] Собираю ролик: undersea-cables (Как интернет попадает в другую страну? Не через спутник 🌊), осталось сценариев: 4
+[2026-12-04 17:03:20] Ролик собран
+[2026-12-04 17:03:22] Загружен на YouTube: https://youtube.com/shorts/epjae_X5WIg
+[2026-12-04 17:03:22] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AYCHQFKWi3J6coo3XWEcaat"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-04 17:03:26] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715495553060325398
+[2026-12-04 17:18:58] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-04 17:19:04] Ролик и описание для TikTok отправлены в бот
+[2026-12-04 17:19:04] Готово: 2026-12-04 17-19 undersea-cables.mp4
