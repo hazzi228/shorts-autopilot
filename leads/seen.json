@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78690",
-  "tg:zakazy_freelance/78691",
-  "rss:https://www.fl.ru/projects/5528843/dizayn-pervogo-ekrana-sayta-bez-ii.html",
   "tg:zakazy_freelance/78692",
   "rss:https://www.fl.ru/projects/5528844/sobrat-semanticheskoe-yadro.html",
   "tg:zakazy_freelance/78693",
@@ -4999,7 +4996,10 @@
   "tg:program_job/7106",
   "tg:freelancce/16984",
   "tg:frilancekomfort/14512",
-  "tg:sova_freelance/16907"
+  "tg:sova_freelance/16907",
+  "tg:freelancce/16985",
+  "tg:FrWork3/16463",
+  "tg:FreelanceBay/16911"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
