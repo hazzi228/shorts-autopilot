@@ -1,12 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78699",
-  "tg:frilancekomfort/14399",
-  "tg:zakazy_freelance/78700",
-  "tg:onlinevakansii/10791",
-  "rss:https://www.fl.ru/projects/5528848/ostavit-otzyiv-s-kart.html",
-  "tg:workk_on/19110",
-  "rss:https://www.fl.ru/projects/5528846/cozdat-onlayn-tablitsu-s-dostupom-dlya-neskolkih-sotrudnikov-.html",
   "tg:zakazy_freelance/78701",
   "rss:https://www.fl.ru/projects/5528850/ustanovit-davinci-resolve-studio-i-adobe-lightroom-classic-na-mac.html",
   "tg:zakazy_freelance/78702",
@@ -4999,7 +4992,14 @@
   "tg:sova_freelance/16911",
   "tg:sova_freelance/16912",
   "tg:program_job/7113",
-  "tg:frilancekomfort/14513"
+  "tg:frilancekomfort/14513",
+  "tg:FreelanceBay/16913",
+  "tg:program_job/7114",
+  "tg:program_job/7115",
+  "tg:program_job/7116",
+  "tg:program_job/7117",
+  "tg:program_job/7118",
+  "tg:freelancce/16989"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5392,7 +5392,10 @@
   "4ac8721a5a93bceb68a82de975d77083",
   "37fdf6c5674f4dd426a3033830a1a6f0",
   "42b44a56724da9344c60f5e6e9c967dd",
-  "7b497da5bacea9e01625f64fb800b2d8"
+  "7b497da5bacea9e01625f64fb800b2d8",
+  "8ee51c707ac43fd30bc0286b15cda0ef",
+  "a9bd0f893a7db1195e3a4cba35d46c31",
+  "f0f41a6d27af328c85a014100588d67b"
  ],
  "chat_ids": [
   "8301728829"
