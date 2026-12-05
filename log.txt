@@ -1198,3 +1198,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-05 08:06:57] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715727743903680534
 [2026-12-05 08:20:05] Отправлен в черновики TikTok: Друг прислал: «Это ты на фото?» Что будет, если нажать? 📸
 [2026-12-05 08:20:05] Готово: 2026-12-05 08-20 friend-photo-link.mp4
+[2026-12-05 11:05:22] Собираю рекламный ролик: ad-steam-fee (Сколько Valve забирает с каждого скина в Steam 🎯)
+[2026-12-05 11:06:02] Ролик собран
+[2026-12-05 11:06:04] Загружен на YouTube: https://youtube.com/shorts/fSp_DUU4kZY
+[2026-12-05 11:06:04] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"A_uu_SL2r2WSTja41hsoaKM"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-05 11:06:07] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715774538184771606
+[2026-12-05 11:21:38] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-05 11:21:41] Ролик и описание для TikTok отправлены в бот
+[2026-12-05 11:21:41] Готово: 2026-12-05 11-21 ad-steam-fee.mp4
