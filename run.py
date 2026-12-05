@@ -292,6 +292,14 @@ def main():
             except Exception as e:
                 log("Ошибка отправки в TikTok: " + str(e)[:300])
 
+            # Рекламу Playerok вместе с текстом присылаем админам в бота @PortfolioHazzer_bot.
+            if is_ad:
+                try:
+                    import tg_notify
+                    tg_notify.send_ad(tmp_video, sc, log, video_id, err)
+                except Exception as e:
+                    log("Ошибка отправки рекламы в бота: " + str(e)[:300])
+
         # в папке на рабочем столе остаётся только свежий ролик и его описание
         out_dir = output_dir(cfg)
         for old in glob.glob(os.path.join(out_dir, "*.mp4")):
