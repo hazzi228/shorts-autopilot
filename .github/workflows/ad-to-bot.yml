@@ -1,0 +1,35 @@
+name: Реклама Playerok в бота (проверка)
+
+# Собирает следующий рекламный ролик из ads.json и присылает его с текстом админам @PortfolioHazzer_bot.
+# На YouTube ничего не выкладывает и state.json не трогает.
+on:
+  workflow_dispatch:
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Собрать и отправить
+        env:
+          PORTFOLIO_BOT_TOKEN: ${{ secrets.PORTFOLIO_BOT_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          mkdir -p work
+          python -u - <<'PY'
+          import json, sys, engine, tg_notify
+          ads = json.load(open("ads.json", encoding="utf-8"))
+          state = json.load(open("state.json", encoding="utf-8"))
+          sc = ads[state.get("ads_done", 0) % len(ads)]
+          engine.build(sc, "work/video.mp4", "work")
+          n = tg_notify.send_ad("work/video.mp4", sc, print, head="🧪 Проверка: так будет приходить каждая реклама Playerok (" + sc["yt_title"] + ")")
+          sys.exit(0 if n else 1)
+          PY
