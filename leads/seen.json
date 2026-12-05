@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78719",
-  "tg:program_job/6699",
-  "tg:sova_freelance/16743",
   "tg:zakazy_freelance/78720",
   "rss:https://www.fl.ru/projects/5528870/sdelay-dekompilyatsiyu-torgovogo-sovetnika-iz-formata-ex4-v-ishodnik.html",
   "tg:zakazy_freelance/78721",
@@ -4999,7 +4996,10 @@
   "tg:sova_freelance/16918",
   "tg:program_job/7132",
   "tg:FreelanceBay/16919",
-  "tg:freelancce/16998"
+  "tg:freelancce/16998",
+  "tg:program_job/7133",
+  "tg:frilancekomfort/14517",
+  "tg:freelancce/16999"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
