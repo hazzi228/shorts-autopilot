@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78717",
-  "tg:zakazy_freelance/78718",
-  "tg:FreeWorkFeed/4262",
-  "rss:https://www.fl.ru/projects/5528869/wordpress-razrabotchik-vossozdat-2-sayta-jilyih-kompleksov-katalog-kvartir-formyi-karta.html",
   "tg:program_job/6698",
   "tg:zakazy_freelance/78719",
   "tg:program_job/6699",
@@ -4999,7 +4995,11 @@
   "tg:FreelanceBay/16917",
   "tg:sova_freelance/16916",
   "tg:freelancce/16997",
-  "tg:FrWork3/16469"
+  "tg:FrWork3/16469",
+  "tg:sova_freelance/16917",
+  "tg:sova_freelance/16918",
+  "tg:program_job/7132",
+  "tg:FreelanceBay/16919"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
