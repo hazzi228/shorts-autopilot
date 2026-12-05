@@ -11,7 +11,7 @@ os.chdir(S)
 CONFIG = os.path.join(S, "config.json")
 SCEN = os.path.join(S, "scenarios.json")
 ADS = os.path.join(S, "ads.json")  # рекламные ролики для слота 14:00, идут по кругу
-SERIES = os.path.join(S, "series.json")  # готовые нарезки длинного мультфильма для слота 17:00, по порядку, один раз
+SERIES = os.path.join(S, "series.json")  # готовые нарезки длинного мультфильма для слота 20:00, по порядку, один раз
 SERIES_BRANCH = "series"  # ветка, где лежат сами mp4 нарезок (в main их нет, чтобы не раздувать каждый checkout)
 STATE = os.path.join(S, "state.json")
 TOKEN = os.path.join(S, "token.json")
@@ -170,7 +170,8 @@ def pid_alive(pid):
 
 SLOTS_MSK = [11, 14, 17, 20]  # во сколько по Москве выходят ролики (выбрано по статистике YouTube 2026-11-17: зрители активнее всего 12–21)
 AD_SLOT_MSK = 14             # в этот слот выходит реклама бота для продавцов Playerok (ads.json), в остальные факты
-SERIES_SLOT_MSK = 17         # пока в series.json есть невыпущенные части, в этот слот выходит часть вместо факта
+SERIES_SLOT_MSK = 20         # пока в series.json есть невыпущенные части, в этот слот выходит часть вместо факта
+                             # (было 17, но по статистике 28.11–04.12 факты в 17:00 набирали ~1900 просмотров, а части мультфильма ~670)
 SLOT_WINDOW_H = 3            # если GitHub опоздал, ролик всё равно выходит в течение 3 часов после слота
 
 
@@ -316,7 +317,7 @@ def main():
             if is_series:
                 state.setdefault("series_done", []).append(sc["id"])
                 if len(series_todo) == 1:
-                    log("Нарезки мультфильма закончились: слот 17:00 снова с фактами. Пора делать новое длинное видео.")
+                    log("Нарезки мультфильма закончились: слот 20:00 снова с фактами. Пора делать новое длинное видео.")
             elif is_ad:
                 state["ads_done"] = state.get("ads_done", 0) + 1
             else:
