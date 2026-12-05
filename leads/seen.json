@@ -1,6 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78716",
   "tg:theyseeku/40357",
   "rss:https://www.fl.ru/projects/5528866/proektirovanie-injenernyih-ssitemyi-dlya-kapitalnogo-remonta-mkd.html",
   "rss:https://www.fl.ru/projects/5528867/revyu-shemyi-i-razvodki-promyishlennogo-kontrollera-kicad-10-6-slov-esp32-p4--stm32h7.html",
@@ -4999,7 +4998,8 @@
   "tg:program_job/7129",
   "tg:freelancce/16996",
   "tg:program_job/7130",
-  "tg:program_job/7131"
+  "tg:program_job/7131",
+  "tg:FreelanceBay/16917"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
