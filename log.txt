@@ -1191,3 +1191,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-04 17:18:58] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-04 17:19:04] Ролик и описание для TikTok отправлены в бот
 [2026-12-04 17:19:04] Готово: 2026-12-04 17-19 undersea-cables.mp4
+[2026-12-05 08:05:28] Собираю ролик: friend-photo-link (Друг прислал: «Это ты на фото?» Что будет, если нажать? 📸), осталось сценариев: 3
+[2026-12-05 08:06:51] Ролик собран
+[2026-12-05 08:06:53] Загружен на YouTube: https://youtube.com/shorts/ZgudmCVIhkM
+[2026-12-05 08:06:53] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AGuO2liftBzDEZoqiB9YNn4"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-05 08:06:57] TikTok: ролик загружен, publish_id v_inbox_file~v2.7715727743903680534
+[2026-12-05 08:20:05] Отправлен в черновики TikTok: Друг прислал: «Это ты на фото?» Что будет, если нажать? 📸
+[2026-12-05 08:20:05] Готово: 2026-12-05 08-20 friend-photo-link.mp4
