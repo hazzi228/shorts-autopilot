@@ -1,6 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78731",
   "tg:program_job/6702",
   "tg:zakazy_freelance/78732",
   "rss:https://www.fl.ru/projects/5528872/2d-animatsii-personaja-i-predmetyi.html",
@@ -4999,7 +4998,8 @@
   "tg:freelancce/17004",
   "tg:program_job/7136",
   "tg:freelancce/17005",
-  "tg:FreelanceBay/16924"
+  "tg:FreelanceBay/16924",
+  "tg:freelancce/17006"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
