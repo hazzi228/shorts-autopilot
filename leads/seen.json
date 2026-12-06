@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:freelancce/16703",
-  "rss:https://www.fl.ru/projects/5528881/ostavit-otzyiv-na-kartah-5.html",
   "tg:freelancetaverna/4159",
   "tg:zakazy_freelance/78750",
   "tg:FreelanceBay/16759",
@@ -4999,7 +4997,9 @@
   "tg:FreelanceBay/16931",
   "tg:freelancce/17016",
   "tg:program_job/7150",
-  "tg:program_job/7151"
+  "tg:program_job/7151",
+  "tg:freelancce/17017",
+  "tg:program_job/7152"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5399,7 +5399,8 @@
   "7191b6a5feda5ad7be55ddee9cf02af1",
   "ce85cc6beb10730c2331e9da21c5b17f",
   "fb24ad06912b6243854939cb284f81d8",
-  "e21451d1a2854378427ef362ef2bbe16"
+  "e21451d1a2854378427ef362ef2bbe16",
+  "622888282d470b160b70e2de03294ac1"
  ],
  "chat_ids": [
   "8301728829"
