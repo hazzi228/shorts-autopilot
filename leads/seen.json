@@ -1,8 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528878/programmist-1supp-dlya-integratsii-s-vneshnim-servisom-tolko-realnyiy-opyit.html",
-  "rss:https://www.fl.ru/projects/5528879/sayt-pod-klyuch.html",
-  "tg:program_job/6704",
   "tg:zakazy_freelance/78746",
   "tg:sova_freelance/16744",
   "rss:https://www.fl.ru/projects/5528880/redizayn-sayta-na-wordpress--bazovaya-seo-optimizatsiya.html",
@@ -4999,7 +4996,10 @@
   "tg:program_job/7144",
   "tg:sova_freelance/16926",
   "tg:program_job/7145",
-  "tg:sova_freelance/16927"
+  "tg:sova_freelance/16927",
+  "tg:program_job/7146",
+  "tg:freelancce/17013",
+  "tg:FrWork3/16476"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
