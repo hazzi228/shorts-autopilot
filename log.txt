@@ -1229,3 +1229,12 @@ RuntimeError: raqm_layout() failed.
 [2026-12-06 08:06:40] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716099274396076034
 [2026-12-06 08:22:06] Отправлен в черновики TikTok: Твой пароль утёк в сеть. Что будет дальше? 🔓
 [2026-12-06 08:22:06] Готово: 2026-12-06 08-22 password-leak-2fa.mp4
+[2026-12-06 11:05:31] Собираю рекламный ролик: ad-diablo-auction (Blizzard разрешила продавать вещи за реальные деньги. Зря 💸)
+[2026-12-06 11:06:48] Ролик собран
+[2026-12-06 11:06:50] Загружен на YouTube: https://youtube.com/shorts/UfHwkbCgQsc
+[2026-12-06 11:06:50] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"Am18VnNFUNoap-KIuTyRgZa"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-06 11:06:54] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716145832899135510
+[2026-12-06 11:22:31] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-06 11:22:38] Ролик и описание для TikTok отправлены в бот
+[2026-12-06 11:22:43] Реклама отправлена в бота админам: 2
+[2026-12-06 11:22:43] Готово: 2026-12-06 11-22 ad-diablo-auction.mp4
