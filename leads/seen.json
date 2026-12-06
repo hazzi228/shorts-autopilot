@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78746",
-  "tg:sova_freelance/16744",
-  "rss:https://www.fl.ru/projects/5528880/redizayn-sayta-na-wordpress--bazovaya-seo-optimizatsiya.html",
-  "tg:zakazy_freelance/78747",
   "tg:onlinevakansii/10793",
   "tg:sova_freelance/16745",
   "tg:zakazy_freelance/78748",
@@ -4999,7 +4995,11 @@
   "tg:sova_freelance/16927",
   "tg:program_job/7146",
   "tg:freelancce/17013",
-  "tg:FrWork3/16476"
+  "tg:FrWork3/16476",
+  "tg:freelancce/17014",
+  "tg:FrWork3/16477",
+  "tg:program_job/7147",
+  "tg:program_job/7148"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
