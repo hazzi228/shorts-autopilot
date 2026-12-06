@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78743",
-  "rss:https://www.fl.ru/projects/5528877/razrabotka-dizayna-upakovki-zubnoy-schtki-ruchki.html",
-  "tg:zakazy_freelance/78744",
-  "tg:zakazy_freelance/78745",
   "rss:https://www.fl.ru/projects/5528878/programmist-1supp-dlya-integratsii-s-vneshnim-servisom-tolko-realnyiy-opyit.html",
   "rss:https://www.fl.ru/projects/5528879/sayt-pod-klyuch.html",
   "tg:program_job/6704",
@@ -4999,7 +4995,11 @@
   "tg:FreelanceBay/16929",
   "tg:frilancekomfort/14519",
   "tg:FrWork3/16475",
-  "tg:freelancce/17012"
+  "tg:freelancce/17012",
+  "tg:program_job/7144",
+  "tg:sova_freelance/16926",
+  "tg:program_job/7145",
+  "tg:sova_freelance/16927"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5397,7 +5397,8 @@
   "a9bd0f893a7db1195e3a4cba35d46c31",
   "f0f41a6d27af328c85a014100588d67b",
   "7191b6a5feda5ad7be55ddee9cf02af1",
-  "ce85cc6beb10730c2331e9da21c5b17f"
+  "ce85cc6beb10730c2331e9da21c5b17f",
+  "fb24ad06912b6243854939cb284f81d8"
  ],
  "chat_ids": [
   "8301728829"
