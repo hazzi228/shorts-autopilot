@@ -1238,3 +1238,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-06 11:22:38] Ролик и описание для TikTok отправлены в бот
 [2026-12-06 11:22:43] Реклама отправлена в бота админам: 2
 [2026-12-06 11:22:43] Готово: 2026-12-06 11-22 ad-diablo-auction.mp4
+[2026-12-06 14:05:29] Собираю ролик: overnight-charging (Ставишь телефон на зарядку на всю ночь? Вот что с ним происходит 🔌), осталось сценариев: 10
+[2026-12-06 14:07:54] Ролик собран
+[2026-12-06 14:07:56] Загружен на YouTube: https://youtube.com/shorts/4Zb2Tr6rvF8
+[2026-12-06 14:07:56] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"A0KHOAMiEoHYoYcsHudSeJi"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-06 14:07:59] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716192345800591382
+[2026-12-06 14:23:31] Отправлен в черновики TikTok: Ставишь телефон на зарядку на всю ночь? Вот что с ним происходит 🔌
+[2026-12-06 14:23:31] Готово: 2026-12-06 14-23 overnight-charging.mp4
