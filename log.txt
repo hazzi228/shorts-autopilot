@@ -1222,3 +1222,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-05 17:22:01] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-05 17:22:06] Ролик и описание для TikTok отправлены в бот
 [2026-12-05 17:22:06] Готово: 2026-12-05 17-22 escape-key.mp4
+[2026-12-06 08:05:26] Собираю ролик: password-leak-2fa (Твой пароль утёк в сеть. Что будет дальше? 🔓), осталось сценариев: 11
+[2026-12-06 08:06:35] Ролик собран
+[2026-12-06 08:06:37] Загружен на YouTube: https://youtube.com/shorts/-ptu4cdnJ9g
+[2026-12-06 08:06:37] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AA-Q08g70Aeu7SZZx1ldvzc"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-06 08:06:40] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716099274396076034
+[2026-12-06 08:22:06] Отправлен в черновики TikTok: Твой пароль утёк в сеть. Что будет дальше? 🔓
+[2026-12-06 08:22:06] Готово: 2026-12-06 08-22 password-leak-2fa.mp4

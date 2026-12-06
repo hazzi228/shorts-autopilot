@@ -126,7 +126,8 @@
     "year-2038",
     "undersea-cables",
     "friend-photo-link",
-    "escape-key"
+    "escape-key",
+    "password-leak-2fa"
   ],
   "ads_done": 35,
   "series_done": [
