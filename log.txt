@@ -1245,3 +1245,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-06 14:07:59] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716192345800591382
 [2026-12-06 14:23:31] Отправлен в черновики TikTok: Ставишь телефон на зарядку на всю ночь? Вот что с ним происходит 🔌
 [2026-12-06 14:23:31] Готово: 2026-12-06 14-23 overnight-charging.mp4
+[2026-12-06 17:05:27] Выпускаю часть мультфильма: internet-5 (Как найти дорогу без интернета? (часть 5)), осталось частей после неё: 2
+[2026-12-06 17:05:31] Часть взята из ветки series: series/internet-5.mp4
+[2026-12-06 17:05:33] Загружен на YouTube: https://youtube.com/shorts/2xJzzvJp-1Q
+[2026-12-06 17:05:34] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"ASThg2VwA5QhjGeQJ7vxz0B"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-06 17:05:37] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716238286352074774
+[2026-12-06 17:12:35] Отправлен в черновики TikTok: Как найти дорогу без интернета? (часть 5)
+[2026-12-06 17:12:35] Готово: 2026-12-06 17-12 internet-5.mp4
