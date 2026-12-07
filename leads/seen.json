@@ -1,9 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528888/razrabotka-telegram-mini-app-dlya-obrabotki-foto-i-video-s-presetami-pod-klyuch.html",
-  "rss:https://www.fl.ru/projects/5528887/spetsialist-po-yandeks-direkt.html",
-  "tg:zakazy_freelance/78753",
-  "tg:freegolup/4460",
   "tg:zakazy_freelance/78754",
   "tg:FrWork3/16322",
   "tg:FreeWorkFeed/4263",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7153",
   "tg:freelancce/17018",
   "tg:frilancekomfort/14522",
-  "tg:FreelanceBay/16934"
+  "tg:FreelanceBay/16934",
+  "tg:frilancekomfort/14523",
+  "tg:FrWork3/16478",
+  "tg:freelancce/17019",
+  "tg:frilancekomfort/14524"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
