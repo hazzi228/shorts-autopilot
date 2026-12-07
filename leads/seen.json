@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:freelancetaverna/4159",
-  "tg:zakazy_freelance/78750",
   "tg:FreelanceBay/16759",
   "tg:zakazy_freelance/78751",
   "rss:https://www.fl.ru/projects/5528884/18-kreativov-dlya-reklamyi-na-ploschadkah-vk-avito-yandeks.html",
@@ -4999,7 +4997,9 @@
   "tg:program_job/7150",
   "tg:program_job/7151",
   "tg:freelancce/17017",
-  "tg:program_job/7152"
+  "tg:program_job/7152",
+  "tg:frilancekomfort/14520",
+  "tg:frilancekomfort/14521"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
