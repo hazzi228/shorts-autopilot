@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78756",
-  "tg:zakazy_freelance/78757",
-  "rss:https://www.fl.ru/projects/5528892/hochu-byit-frilanserom.html",
-  "tg:zakazy_freelance/78758",
   "rss:https://www.fl.ru/projects/5528893/ischu-opyitnogo-spetsialista-po-privlecheniyu-realnogo-tselevogo-trafika-v-telegram-kanalyi.html",
   "tg:program_job/6706",
   "tg:zakazy_freelance/78759",
@@ -4999,7 +4995,11 @@
   "tg:FrWork3/16479",
   "tg:freelancce/17022",
   "tg:program_job/7154",
-  "tg:sova_freelance/16930"
+  "tg:sova_freelance/16930",
+  "tg:program_job/7155",
+  "tg:FreelanceBay/16936",
+  "tg:rabotka_zdes/13644",
+  "tg:freelancce/17023"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
