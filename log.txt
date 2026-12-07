@@ -1268,3 +1268,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-07 11:13:43] Отправлен в черновики TikTok: В этой игре одна битва стоила 300 тысяч долларов 🚀
 [2026-12-07 11:13:49] Реклама отправлена в бота админам: 2
 [2026-12-07 11:13:49] Готово: 2026-12-07 11-13 ad-eve-battle.mp4
+[2026-12-07 14:05:37] Собираю ролик: sony-first-product (Самый первый гаджет Sony был полным провалом 🍚), осталось сценариев: 8
+[2026-12-07 14:06:48] Ролик собран
+[2026-12-07 14:06:51] Загружен на YouTube: https://youtube.com/shorts/74cnVQyWmJQ
+[2026-12-07 14:06:51] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"Agzy3pIecT4SY3bFDuLqxo9"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-07 14:06:54] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716563183523334166
+[2026-12-07 14:22:04] Отправлен в черновики TikTok: Самый первый гаджет Sony был полным провалом 🍚
+[2026-12-07 14:22:04] Готово: 2026-12-07 14-22 sony-first-product.mp4
