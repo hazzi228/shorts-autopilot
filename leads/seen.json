@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:FreeWorkFeed/4263",
-  "tg:FrWork3/16323",
-  "tg:FreeWorkFeed/4264",
-  "tg:zakazy_freelance/78755",
   "rss:https://www.fl.ru/projects/5528890/razrabotka-kd-ustanovka-perekachki-him-reaktivov.html",
   "rss:https://www.fl.ru/projects/5528891/vnesti-izmeneniya-v-pechatnuyu-formu-1s.html",
   "tg:theyseeku/40365",
@@ -4999,7 +4995,11 @@
   "tg:freelancce/17019",
   "tg:frilancekomfort/14524",
   "tg:freelancce/17020",
-  "tg:FreelanceBay/16935"
+  "tg:FreelanceBay/16935",
+  "tg:sova_freelance/16928",
+  "tg:sova_freelance/16929",
+  "tg:freelancce/17021",
+  "tg:FrWork3/16479"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
