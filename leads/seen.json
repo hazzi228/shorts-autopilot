@@ -1,10 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528893/ischu-opyitnogo-spetsialista-po-privlecheniyu-realnogo-tselevogo-trafika-v-telegram-kanalyi.html",
-  "tg:program_job/6706",
-  "tg:zakazy_freelance/78759",
-  "tg:zakazy_freelance/78760",
-  "tg:zakazy_freelance/78761",
   "tg:zakazy_freelance/78762",
   "tg:theyseeku/40366",
   "tg:freelancce/16704",
@@ -4999,7 +4994,12 @@
   "tg:program_job/7155",
   "tg:FreelanceBay/16936",
   "tg:rabotka_zdes/13644",
-  "tg:freelancce/17023"
+  "tg:freelancce/17023",
+  "tg:FrWork3/16480",
+  "tg:rabotka_zdes/13645",
+  "tg:program_job/7156",
+  "tg:program_job/7157",
+  "tg:sova_freelance/16931"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5400,7 +5400,8 @@
   "ce85cc6beb10730c2331e9da21c5b17f",
   "fb24ad06912b6243854939cb284f81d8",
   "e21451d1a2854378427ef362ef2bbe16",
-  "622888282d470b160b70e2de03294ac1"
+  "622888282d470b160b70e2de03294ac1",
+  "11c3230c5a82c706ff20d5b31a7f5169"
  ],
  "chat_ids": [
   "8301728829"
