@@ -1260,3 +1260,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-07 08:22:38] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-07 08:22:45] Ролик и описание для TikTok отправлены в бот
 [2026-12-07 08:22:45] Готово: 2026-12-07 08-22 tinder-swipe.mp4
+[2026-12-07 11:05:32] Собираю рекламный ролик: ad-eve-battle (В этой игре одна битва стоила 300 тысяч долларов 🚀)
+[2026-12-07 11:06:57] Ролик собран
+[2026-12-07 11:07:00] Загружен на YouTube: https://youtube.com/shorts/FT9KXJ1WZA4
+[2026-12-07 11:07:00] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AgWbdpt-oL3XVhxvbrMxVkF"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-07 11:07:04] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716516945981999126
+[2026-12-07 11:13:43] Отправлен в черновики TikTok: В этой игре одна битва стоила 300 тысяч долларов 🚀
+[2026-12-07 11:13:49] Реклама отправлена в бота админам: 2
+[2026-12-07 11:13:49] Готово: 2026-12-07 11-13 ad-eve-battle.mp4
