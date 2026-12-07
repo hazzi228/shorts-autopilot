@@ -1275,3 +1275,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-07 14:06:54] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716563183523334166
 [2026-12-07 14:22:04] Отправлен в черновики TikTok: Самый первый гаджет Sony был полным провалом 🍚
 [2026-12-07 14:22:04] Готово: 2026-12-07 14-22 sony-first-product.mp4
+[2026-12-07 17:05:31] Выпускаю часть мультфильма: internet-6 («Интернет восстановлен. Бесплатно» (часть 6)), осталось частей после неё: 1
+[2026-12-07 17:05:35] Часть взята из ветки series: series/internet-6.mp4
+[2026-12-07 17:05:38] Загружен на YouTube: https://youtube.com/shorts/JkTwbuDFWgE
+[2026-12-07 17:05:39] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"ATYaRWW1BXjZqCjjae2wmB9"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-07 17:05:43] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716609376974653462
+[2026-12-07 17:20:28] Отправлен в черновики TikTok: «Интернет восстановлен. Бесплатно» (часть 6)
+[2026-12-07 17:20:28] Готово: 2026-12-07 17-20 internet-6.mp4
