@@ -1282,3 +1282,12 @@ RuntimeError: raqm_layout() failed.
 [2026-12-07 17:05:43] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716609376974653462
 [2026-12-07 17:20:28] Отправлен в черновики TikTok: «Интернет восстановлен. Бесплатно» (часть 6)
 [2026-12-07 17:20:28] Готово: 2026-12-07 17-20 internet-6.mp4
+[2026-12-08 08:05:27] Собираю ролик: javascript-10-days (Главный язык интернета создали всего за 10 дней 💻), осталось сценариев: 7
+[2026-12-08 08:06:32] Ролик собран
+[2026-12-08 08:06:35] Загружен на YouTube: https://youtube.com/shorts/A3iUw3WhHPA
+[2026-12-08 08:06:35] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AXsOeEJkJxbmT5XvkmUhVi1"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-08 08:06:38] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716841338846840854
+[2026-12-08 08:18:58] TikTok: статус пока не получен (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))
+[2026-12-08 08:22:45] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-08 08:22:47] Бот не прислал ролик: 404 not found
+[2026-12-08 08:22:47] Готово: 2026-12-08 08-22 javascript-10-days.mp4
