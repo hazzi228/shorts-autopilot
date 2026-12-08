@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78777",
-  "tg:program_job/6708",
-  "tg:zakazy_freelance/78778",
-  "tg:workk_on/19116",
   "tg:zakazy_freelance/78779",
   "rss:https://www.fl.ru/projects/5528896/gotovyiy-klod-dlya-rabotyi.html",
   "rss:https://www.fl.ru/projects/5528897/reklamnyiy-ii-videorolik.html",
@@ -4999,7 +4995,11 @@
   "tg:freelancce/17030",
   "tg:program_job/7166",
   "tg:FrWork3/16485",
-  "tg:FreelanceBay/16942"
+  "tg:FreelanceBay/16942",
+  "tg:frilancekomfort/14528",
+  "tg:freelancce/17031",
+  "tg:program_job/7167",
+  "tg:frilancekomfort/14529"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
