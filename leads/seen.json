@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78779",
-  "rss:https://www.fl.ru/projects/5528896/gotovyiy-klod-dlya-rabotyi.html",
-  "rss:https://www.fl.ru/projects/5528897/reklamnyiy-ii-videorolik.html",
-  "rss:https://www.fl.ru/projects/5528898/sdelay-4-shemyi-dlya-vyistavochnogo-stenda-20-kvm.html",
-  "rss:https://www.fl.ru/projects/5528900/ii-bot-dlya-telegram-chata-otvetyi-po-baze-znaniy--antispam.html",
   "tg:zakazy_freelance/78780",
   "tg:zakazy_freelance/78781",
   "tg:zakazy_freelance/78782",
@@ -4999,7 +4994,12 @@
   "tg:frilancekomfort/14528",
   "tg:freelancce/17031",
   "tg:program_job/7167",
-  "tg:frilancekomfort/14529"
+  "tg:frilancekomfort/14529",
+  "tg:frilancekomfort/14530",
+  "tg:sova_freelance/16933",
+  "tg:freelancce/17032",
+  "tg:FreelanceBay/16943",
+  "tg:FrWork3/16486"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
