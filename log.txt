@@ -1291,3 +1291,12 @@ RuntimeError: raqm_layout() failed.
 [2026-12-08 08:22:45] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-08 08:22:47] Бот не прислал ролик: 404 not found
 [2026-12-08 08:22:47] Готово: 2026-12-08 08-22 javascript-10-days.mp4
+[2026-12-08 11:05:30] Собираю рекламный ролик: ad-second-life (Первый миллионер, который заработал внутри игры 🏰)
+[2026-12-08 11:06:48] Ролик собран
+[2026-12-08 11:06:50] Загружен на YouTube: https://youtube.com/shorts/PnHNSZ-KtTc
+[2026-12-08 11:06:50] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AcDzgpwKNLPwTHRx6iQpcEs"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-08 11:06:53] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716888007810435075
+[2026-12-08 11:22:29] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-08 11:22:31] Бот не прислал ролик: 404 not found
+[2026-12-08 11:22:35] Реклама отправлена в бота админам: 2
+[2026-12-08 11:22:35] Готово: 2026-12-08 11-22 ad-second-life.mp4
