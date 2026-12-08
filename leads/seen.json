@@ -1,13 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528901/napisat-originalnyiy-lor-i-sistemu-syujetnyih-sobyitiy-dlya-servera-minecraft-100200-igrokov.html",
-  "tg:zakazy_freelance/78784",
-  "tg:zakazy_freelance/78785",
-  "tg:zakazy_it/368",
-  "tg:zakazy_freelance/78786",
-  "tg:zakazy_freelance/78787",
-  "tg:zakazy_freelance/78788",
-  "tg:theyseeku/40370",
   "tg:freelancce/16706",
   "tg:zakazy_freelance/78789",
   "tg:FreelanceBay/16760",
@@ -4999,7 +4991,15 @@
   "tg:program_job/7172",
   "tg:freelancce/17033",
   "tg:sova_freelance/16934",
-  "tg:program_job/7173"
+  "tg:program_job/7173",
+  "tg:program_job/7174",
+  "tg:program_job/7175",
+  "tg:frilancekomfort/14531",
+  "tg:program_job/7176",
+  "tg:program_job/7177",
+  "tg:freelancce/17034",
+  "tg:frilancekomfort/14532",
+  "tg:frilancekomfort/14533"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5402,7 +5402,8 @@
   "e21451d1a2854378427ef362ef2bbe16",
   "622888282d470b160b70e2de03294ac1",
   "11c3230c5a82c706ff20d5b31a7f5169",
-  "186325f36b3561e1e853364e0722c294"
+  "186325f36b3561e1e853364e0722c294",
+  "54aa649a90b3b016ff9162d21a7b485d"
  ],
  "chat_ids": [
   "8301728829"
