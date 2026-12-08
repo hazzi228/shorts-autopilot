@@ -1308,3 +1308,12 @@ RuntimeError: raqm_layout() failed.
 [2026-12-08 14:22:37] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
 [2026-12-08 14:22:44] Ролик и описание для TikTok отправлены в бот
 [2026-12-08 14:22:44] Готово: 2026-12-08 14-22 game-boy-bomb.mp4
+[2026-12-08 17:05:31] Выпускаю часть мультфильма: internet-7 (Кто присылал правила? Финал (часть 7)), осталось частей после неё: 0
+[2026-12-08 17:05:36] Часть взята из ветки series: series/internet-7.mp4
+[2026-12-08 17:05:40] Загружен на YouTube: https://youtube.com/shorts/pxaLHUM_p44
+[2026-12-08 17:05:40] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AAZs8kxVO8Fq1EGxrjrIjud"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-08 17:05:45] TikTok: ролик загружен, publish_id v_inbox_file~v2.7716980377969362966
+[2026-12-08 17:21:23] TikTok за 15 минут не обработал ролик (статус PROCESSING_UPLOAD)
+[2026-12-08 17:21:33] Ролик и описание для TikTok отправлены в бот
+[2026-12-08 17:21:33] Нарезки мультфильма закончились: слот 20:00 снова с фактами. Пора делать новое длинное видео.
+[2026-12-08 17:21:33] Готово: 2026-12-08 17-21 internet-7.mp4
