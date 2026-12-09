@@ -1317,3 +1317,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-08 17:21:33] Ролик и описание для TikTok отправлены в бот
 [2026-12-08 17:21:33] Нарезки мультфильма закончились: слот 20:00 снова с фактами. Пора делать новое длинное видео.
 [2026-12-08 17:21:33] Готово: 2026-12-08 17-21 internet-7.mp4
+[2026-12-09 08:05:32] Собираю ролик: first-camera-phone (Первое фото с телефона сделали ради одного младенца 👶), осталось сценариев: 5
+[2026-12-09 08:06:57] Ролик собран
+[2026-12-09 08:07:00] Загружен на YouTube: https://youtube.com/shorts/6Pbz_tVBYpU
+[2026-12-09 08:07:01] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AezEl3NHNltg_gwMhHclPKq"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-09 08:07:04] TikTok: ролик загружен, publish_id v_inbox_file~v2.7717212566414624790
+[2026-12-09 08:22:41] Отправлен в черновики TikTok: Первое фото с телефона сделали ради одного младенца 👶
+[2026-12-09 08:22:41] Готово: 2026-12-09 08-22 first-camera-phone.mp4
