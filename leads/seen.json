@@ -1,10 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528915/dorabotat--kalkulyatsiyu-tsvetnogo-mozaichnogo-pokryitiya-iz-arhitekturnogo-betona.html",
-  "rss:https://www.fl.ru/projects/5528911/proekt-eom-2-stadii-dlya-administrativnogo-zdaniya-900-m--ekspertiza-.html",
-  "rss:https://www.fl.ru/projects/5528906/modelirovanie-stoka-osadkov-s-poverhnosti-krovli-slojnoy-formyi.html",
-  "rss:https://www.fl.ru/projects/5528903/ischu-razrabotchika-1s-unf-s-opyitom-integratsii-s-max---tsifrovoy-id.html",
-  "rss:https://www.fl.ru/projects/5528902/razrabotka-softa.html",
   "tg:zakazy_freelance/78827",
   "tg:zakazy_freelance/78828",
   "tg:freelancce/16709",
@@ -4999,7 +4994,12 @@
   "tg:program_job/7202",
   "tg:freelancce/17048",
   "tg:FreelanceBay/16954",
-  "tg:program_job/7203"
+  "tg:program_job/7203",
+  "tg:sova_freelance/16943",
+  "tg:sova_freelance/16944",
+  "tg:freelancce/17049",
+  "tg:FrWork3/16493",
+  "tg:program_job/7204"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
