@@ -1,11 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78826",
-  "tg:zakazy_it/370",
-  "rss:https://www.fl.ru/projects/5528905/avtomatizatsiya-wb-i-ozon-s-ii-gotovoe-ili-razrabotka-.html",
-  "rss:https://www.fl.ru/projects/5528910/marketolog-v-dolgosrochnyiy-proekt.html",
-  "rss:https://www.fl.ru/projects/5528913/nastroyka-yandeks-direkt.html",
-  "rss:https://www.fl.ru/projects/5528916/proekt-eom-2-stadii-dlya-administrativnogo-zdaniya-90-m.html",
   "rss:https://www.fl.ru/projects/5528915/dorabotat--kalkulyatsiyu-tsvetnogo-mozaichnogo-pokryitiya-iz-arhitekturnogo-betona.html",
   "rss:https://www.fl.ru/projects/5528911/proekt-eom-2-stadii-dlya-administrativnogo-zdaniya-900-m--ekspertiza-.html",
   "rss:https://www.fl.ru/projects/5528906/modelirovanie-stoka-osadkov-s-poverhnosti-krovli-slojnoy-formyi.html",
@@ -4999,7 +4993,13 @@
   "tg:program_job/7199",
   "tg:sova_freelance/16942",
   "tg:freelancce/17047",
-  "tg:program_job/7200"
+  "tg:program_job/7200",
+  "tg:program_job/7201",
+  "tg:FrWork3/16492",
+  "tg:program_job/7202",
+  "tg:freelancce/17048",
+  "tg:FreelanceBay/16954",
+  "tg:program_job/7203"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5406,7 +5406,8 @@
   "54aa649a90b3b016ff9162d21a7b485d",
   "53e7fb275d4189b3fce53ae0dfab78b1",
   "65b6b7e1cdd49b8e70b4a0ff5240ac29",
-  "e65c74c524041ee164281976f9d26433"
+  "e65c74c524041ee164281976f9d26433",
+  "016feeb82a05e6ba5dfe0f78cd0e055b"
  ],
  "chat_ids": [
   "8301728829"
