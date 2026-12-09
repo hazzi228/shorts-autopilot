@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78817",
-  "tg:zakazy_freelance/78818",
-  "tg:zakazy_freelance/78819",
   "rss:https://www.fl.ru/projects/5528912/nujen-otchet-po-injenerno-geodezicheskim-izyiskaniyam.html",
   "tg:zakazy_freelance/78820",
   "tg:zakazy_freelance/78821",
@@ -4999,7 +4996,10 @@
   "tg:FreelanceBay/16951",
   "tg:FreelanceBay/16952",
   "tg:freelancce/17044",
-  "tg:frilancekomfort/14536"
+  "tg:frilancekomfort/14536",
+  "tg:sova_freelance/16941",
+  "tg:program_job/7197",
+  "tg:freelancce/17045"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
