@@ -1340,3 +1340,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-09 14:07:04] TikTok: ролик загружен, publish_id v_inbox_file~v2.7717305468468774934
 [2026-12-09 14:18:42] Отправлен в черновики TikTok: Что на самом деле значит значок Command у Apple ⌘
 [2026-12-09 14:18:42] Готово: 2026-12-09 14-18 mac-command-symbol.mp4
+[2026-12-09 17:05:47] Собираю ролик: mario-clouds (Секрет облаков в Марио, который никто не замечал 🍄), осталось сценариев: 11
+[2026-12-09 17:06:45] Ролик собран
+[2026-12-09 17:06:47] Загружен на YouTube: https://youtube.com/shorts/9xAviqjnlII
+[2026-12-09 17:06:47] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"A5TPFfwSGxLIwC4PyE4c8gL"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-09 17:06:50] TikTok: ролик загружен, publish_id v_inbox_file~v2.7717351863674390550
+[2026-12-09 17:21:55] Отправлен в черновики TikTok: Секрет облаков в Марио, который никто не замечал 🍄
+[2026-12-09 17:21:55] Готово: 2026-12-09 17-21 mario-clouds.mp4
