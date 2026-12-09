@@ -1333,3 +1333,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-09 11:22:10] Ролик и описание для TikTok отправлены в бот
 [2026-12-09 11:22:15] Реклама отправлена в бота админам: 2
 [2026-12-09 11:22:15] Готово: 2026-12-09 11-22 ad-entropia-asteroid.mp4
+[2026-12-09 14:05:34] Собираю ролик: mac-command-symbol (Что на самом деле значит значок Command у Apple ⌘), осталось сценариев: 12
+[2026-12-09 14:06:57] Ролик собран
+[2026-12-09 14:07:00] Загружен на YouTube: https://youtube.com/shorts/lN8Vn2U3lfw
+[2026-12-09 14:07:00] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"AMApSZnESnTnR_aE9aEiJoM"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-09 14:07:04] TikTok: ролик загружен, publish_id v_inbox_file~v2.7717305468468774934
+[2026-12-09 14:18:42] Отправлен в черновики TikTok: Что на самом деле значит значок Command у Apple ⌘
+[2026-12-09 14:18:42] Готово: 2026-12-09 14-18 mac-command-symbol.mp4
