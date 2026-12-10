@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78962",
-  "rss:https://www.fl.ru/projects/5528921/marketolog-dlya-pervogo-reklamnogo-testa-prilojeniya-.html",
-  "rss:https://www.fl.ru/projects/5528923/ischu-opyitnogo-konstruktora-v-bazis-mebelschik-b3d-dlya-podgotovki-proekta-pod-chpu.html",
-  "rss:https://www.fl.ru/projects/5528929/pomoschnitsa-pomoschnik-v-brend-ukrasheniy-marketing-smm-kontent.html",
-  "rss:https://www.fl.ru/projects/5528928/verstka-sayta.html",
   "rss:https://www.fl.ru/projects/5528930/reklama-tg-kanala.html",
   "rss:https://www.fl.ru/projects/5528926/montaj-after-effects-stiker-animatsiya.html",
   "rss:https://www.fl.ru/projects/5528922/veb-prilojenie.html",
@@ -4999,7 +4994,12 @@
   "tg:program_job/7228",
   "tg:FrWork3/16500",
   "tg:FreelanceBay/16962",
-  "tg:freelancce/17061"
+  "tg:freelancce/17061",
+  "tg:program_job/7229",
+  "tg:FrWork3/16501",
+  "tg:freelancce/17062",
+  "tg:program_job/7230",
+  "tg:program_job/7231"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
