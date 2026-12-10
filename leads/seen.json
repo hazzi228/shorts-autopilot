@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:FreelanceBay/16761",
-  "tg:zakazy_freelance/78963",
-  "tg:zakazy_freelance/78964",
-  "tg:zakazy_freelance/78965",
   "tg:zakazy_freelance/78966",
   "tg:zakazy_freelance/78967",
   "rss:https://www.fl.ru/projects/5528937/avtomatizatsiya-deystviy-v-brauzere.html",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7232",
   "tg:frilancekomfort/14546",
   "tg:freelancce/17063",
-  "tg:FreelanceBay/16964"
+  "tg:FreelanceBay/16964",
+  "tg:program_job/7233",
+  "tg:program_job/7234",
+  "tg:FrWork3/16502",
+  "tg:sova_freelance/16953"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
