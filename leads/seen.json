@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:freegolup/4478",
-  "tg:zakazy_freelance/78959",
-  "tg:zakazy_freelance/78960",
-  "tg:zakazy_freelance/78961",
   "tg:zakazy_freelance/78962",
   "rss:https://www.fl.ru/projects/5528921/marketolog-dlya-pervogo-reklamnogo-testa-prilojeniya-.html",
   "rss:https://www.fl.ru/projects/5528923/ischu-opyitnogo-konstruktora-v-bazis-mebelschik-b3d-dlya-podgotovki-proekta-pod-chpu.html",
@@ -4999,7 +4995,11 @@
   "tg:frilancekomfort/14544",
   "tg:frilancekomfort/14545",
   "tg:freelancce/17060",
-  "tg:sova_freelance/16952"
+  "tg:sova_freelance/16952",
+  "tg:program_job/7228",
+  "tg:FrWork3/16500",
+  "tg:FreelanceBay/16962",
+  "tg:freelancce/17061"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
