@@ -1347,3 +1347,10 @@ RuntimeError: raqm_layout() failed.
 [2026-12-09 17:06:50] TikTok: ролик загружен, publish_id v_inbox_file~v2.7717351863674390550
 [2026-12-09 17:21:55] Отправлен в черновики TikTok: Секрет облаков в Марио, который никто не замечал 🍄
 [2026-12-09 17:21:55] Готово: 2026-12-09 17-21 mario-clouds.mp4
+[2026-12-10 08:05:28] Собираю ролик: google-homepage (Почему главная страница Google всегда пустая 🔍), осталось сценариев: 10
+[2026-12-10 08:06:16] Ролик собран
+[2026-12-10 08:06:18] Загружен на YouTube: https://youtube.com/shorts/uMSJW1NVJqQ
+[2026-12-10 08:06:18] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"ANeW7XbdEhsNzCHDF8Ghjot"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-10 08:06:21] TikTok: ролик загружен, publish_id v_inbox_file~v2.7717582810953418774
+[2026-12-10 08:18:29] Отправлен в черновики TikTok: Почему главная страница Google всегда пустая 🔍
+[2026-12-10 08:18:29] Готово: 2026-12-10 08-18 google-homepage.mp4
