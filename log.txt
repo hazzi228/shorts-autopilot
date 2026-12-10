@@ -1354,3 +1354,11 @@ RuntimeError: raqm_layout() failed.
 [2026-12-10 08:06:21] TikTok: ролик загружен, publish_id v_inbox_file~v2.7717582810953418774
 [2026-12-10 08:18:29] Отправлен в черновики TikTok: Почему главная страница Google всегда пустая 🔍
 [2026-12-10 08:18:29] Готово: 2026-12-10 08-18 google-homepage.mp4
+[2026-12-10 11:05:40] Собираю рекламный ролик: ad-steam-fee (Сколько Valve забирает с каждого скина в Steam 🎯)
+[2026-12-10 11:06:21] Ролик собран
+[2026-12-10 11:06:23] Загружен на YouTube: https://youtube.com/shorts/xcngBV1LyOg
+[2026-12-10 11:06:23] Ошибка публикации в Instagram: ключ не открывает Instagram 17841443254640267: {"error":{"message":"Error validating application. Application has been deleted.","code":190,"type":"OAuthException","fbtrace_id":"ActZtRh7xMwj1QWKRbOLQhL"}}; страницы: {'error': {'message': 'Error validating application. Application has been deleted.',
+[2026-12-10 11:06:26] TikTok: ролик загружен, publish_id v_inbox_file~v2.7717630035780372502
+[2026-12-10 11:14:57] Отправлен в черновики TikTok: Сколько Valve забирает с каждого скина в Steam 🎯
+[2026-12-10 11:15:09] Реклама отправлена в бота админам: 2
+[2026-12-10 11:15:09] Готово: 2026-12-10 11-15 ad-steam-fee.mp4
