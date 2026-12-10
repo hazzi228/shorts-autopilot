@@ -279,9 +279,10 @@ def main():
                 log(traceback.format_exc())
             # Reels только после YouTube: иначе при повторе сценария в Instagram вышел бы дубль.
             # Ошибка Instagram не мешает YouTube и не ломает запуск.
+            # Выключено с 2026-12-10 ("instagram": false в config.json): Meta заблокировала бизнес-аккаунты.
             try:
                 import instagram
-                link = instagram.upload(tmp_video, sc, log) if video_id else None
+                link = instagram.upload(tmp_video, sc, log) if video_id and cfg.get("instagram", True) else None
                 if link:
                     log("Опубликован в Instagram: " + link)
             except Exception as e:

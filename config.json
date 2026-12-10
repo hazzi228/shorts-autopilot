@@ -1,5 +1,6 @@
 {
   "privacy": "public",
   "upload": true,
-  "output_dir": "out"
+  "output_dir": "out",
+  "instagram": false
 }
