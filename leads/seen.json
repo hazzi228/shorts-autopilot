@@ -1,11 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528919/sdelat-odnostranichnyiy-sayt-uslug-po-remontu-byitovoy-i-tsifrovoy-tehniki-dlya-priema-zayavok.html",
-  "tg:program_job/6714",
-  "tg:program_job/6715",
-  "tg:zakazy_freelance/78898",
-  "tg:zakazy_freelance/78899",
-  "tg:zakazy_freelance/78900",
   "tg:zakazy_freelance/78901",
   "tg:zakazy_freelance/78902",
   "tg:zakazy_freelance/78903",
@@ -4999,7 +4993,13 @@
   "tg:freelancce/17053",
   "tg:rabotka_zdes/13646",
   "tg:program_job/7214",
-  "tg:program_job/7215"
+  "tg:program_job/7215",
+  "tg:rabotka_zdes/13647",
+  "tg:FrWork3/16495",
+  "tg:program_job/7216",
+  "tg:FreelanceBay/16957",
+  "tg:program_job/7217",
+  "tg:freelancce/17054"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
