@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/78987",
-  "tg:workk_on/19120",
-  "tg:zakazy_freelance/78988",
-  "rss:https://www.fl.ru/projects/5528943/zadachi-po-saytu-cherez-1s-bitriks-i-1s-kompleksnaya-avtomatizatsiya.html",
   "rss:https://www.fl.ru/projects/5528945/kartochka-vb-ozon-yandeks-market-.html",
   "rss:https://www.fl.ru/projects/5528946/podgotovka-kp-dlya-smet.html",
   "rss:https://www.fl.ru/projects/5528948/reklamnyie-banneryi.html",
@@ -4999,7 +4995,11 @@
   "tg:sova_freelance/16958",
   "tg:freelancce/17073",
   "tg:program_job/7247",
-  "tg:FrWork3/16505"
+  "tg:FrWork3/16505",
+  "tg:freelancce/17074",
+  "tg:program_job/7248",
+  "tg:program_job/7249",
+  "tg:program_job/7250"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
