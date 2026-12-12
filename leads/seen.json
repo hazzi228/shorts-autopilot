@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:program_job/6721",
-  "tg:zakazy_freelance/79002",
-  "tg:sova_freelance/16750",
-  "tg:zakazy_freelance/79003",
-  "tg:zakazy_freelance/79004",
   "tg:zakazy_freelance/79005",
   "rss:https://www.fl.ru/projects/5528960/pomoschnitsa-pomoschnik-v-brend-ukrasheniy-marketing-smm-kontent.html",
   "tg:zakazy_freelance/79006",
@@ -4999,7 +4994,12 @@
   "tg:sova_freelance/16962",
   "tg:freelancce/17082",
   "tg:FreelanceBay/16975",
-  "tg:freelancce/17083"
+  "tg:freelancce/17083",
+  "tg:sova_freelance/16963",
+  "tg:program_job/7262",
+  "tg:program_job/7263",
+  "tg:FrWork3/16512",
+  "tg:sova_freelance/16964"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
