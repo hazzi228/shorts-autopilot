@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:program_job/6722",
-  "tg:FrWork3/16327",
   "tg:zakazy_freelance/79007",
   "tg:program_job/6723",
   "rss:https://www.fl.ru/projects/5528963/zakryitoe-testirovanie-4-android-prilojeniy-na-12-ustroystvah-14-dney.html",
@@ -4999,7 +4997,9 @@
   "tg:sova_freelance/16964",
   "tg:FreelanceBay/16976",
   "tg:frilancekomfort/14551",
-  "tg:freelancce/17084"
+  "tg:freelancce/17084",
+  "tg:freelancce/17085",
+  "tg:FreelanceBay/16977"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
