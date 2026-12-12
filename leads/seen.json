@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79012",
-  "tg:frilancekomfort/14407",
   "rss:https://www.fl.ru/projects/5528967/sozdanie-internet-magazina.html",
   "tg:zakazy_freelance/79013",
   "rss:https://www.fl.ru/projects/5528968/video-montaj-40-sek.html",
@@ -4999,7 +4997,9 @@
   "tg:sova_freelance/16966",
   "tg:freelancce/17090",
   "tg:FreelanceBay/16980",
-  "tg:freelancce/17091"
+  "tg:freelancce/17091",
+  "tg:freelancce/17092",
+  "tg:program_job/7266"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5410,7 +5410,8 @@
   "016feeb82a05e6ba5dfe0f78cd0e055b",
   "9eb4a0ddd4e87cfde894c4bdc5315b4e",
   "da94c19c83760b7e7a6392ba15f85a6b",
-  "f6d3470bbbf63abf37a1209927c69298"
+  "f6d3470bbbf63abf37a1209927c69298",
+  "01aeffa1b489cabd4314bbda543ee0a4"
  ],
  "chat_ids": [
   "8301728829"
