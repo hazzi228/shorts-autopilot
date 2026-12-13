@@ -10,7 +10,7 @@ S = os.path.dirname(os.path.abspath(__file__))
 os.chdir(S)
 CONFIG = os.path.join(S, "config.json")
 SCEN = os.path.join(S, "scenarios.json")
-ADS = os.path.join(S, "ads.json")  # рекламные ролики для слота 14:00, идут по кругу
+ADS = os.path.join(S, "ads.json")  # рекламные ролики для слота 14:00, каждый выходит только один раз (state.json ads_used)
 SERIES = os.path.join(S, "series.json")  # готовые нарезки длинного мультфильма для слота 20:00, по порядку, один раз
 SERIES_BRANCH = "series"  # ветка, где лежат сами mp4 нарезок (в main их нет, чтобы не раздувать каждый checkout)
 STATE = os.path.join(S, "state.json")
@@ -238,7 +238,11 @@ def main():
         cfg = load_json(CONFIG, {})
         scenarios = load_json(SCEN, [])
         state = load_json(STATE, {"used": []})
-        ads = load_json(ADS, [])
+        # Рекламу не повторяем: YouTube перестаёт показывать одинаковые перезаливы (с 06.12 повторы набирали 1–2 просмотра).
+        # Когда новые закончились, в слот рекламы выходит обычный ролик, пока Claude не допишет пачку в ads.json.
+        ads = [a for a in load_json(ADS, []) if a["id"] not in state.get("ads_used", [])]
+        if not ads and current_slot()[0] == AD_SLOT_MSK and "--fact" not in sys.argv:
+            log("Новые рекламные ролики закончились: вместо рекламы выйдет обычный ролик. Попроси Claude дописать ads.json.")
         is_ad = bool(ads) and ("--ad" in sys.argv or ("--fact" not in sys.argv and current_slot()[0] == AD_SLOT_MSK))
         todo = [s for s in scenarios if s["id"] not in state["used"]]
         series_todo = [p for p in load_json(SERIES, []) if p["id"] not in state.get("series_done", [])]
@@ -247,8 +251,8 @@ def main():
             sc = series_todo[0]
             log("Выпускаю часть мультфильма: %s (%s), осталось частей после неё: %d" % (sc["id"], sc["yt_title"], len(series_todo) - 1))
         elif is_ad:
-            sc = ads[state.get("ads_done", 0) % len(ads)]
-            log("Собираю рекламный ролик: %s (%s)" % (sc["id"], sc["yt_title"]))
+            sc = ads[0]
+            log("Собираю рекламный ролик: %s (%s), новых реклам после него: %d" % (sc["id"], sc["yt_title"], len(ads) - 1))
         elif not todo:
             log("Сценарии закончились. Попроси Claude сделать новую пачку и положить scenarios.json в эту папку.")
             return
@@ -321,6 +325,7 @@ def main():
                     log("Нарезки мультфильма закончились: слот 20:00 снова с фактами. Пора делать новое длинное видео.")
             elif is_ad:
                 state["ads_done"] = state.get("ads_done", 0) + 1
+                state.setdefault("ads_used", []).append(sc["id"])
             else:
                 state["used"].append(sc["id"])
             save_json(STATE, state)
