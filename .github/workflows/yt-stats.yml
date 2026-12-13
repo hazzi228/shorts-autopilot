@@ -1,0 +1,30 @@
+name: YouTube stats
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/yt_stats.py", ".github/workflows/yt-stats.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/checkout@v5
+        with:
+          path: tools-src
+      - name: Собрать статистику
+        env:
+          YT_API_KEY: ""
+        run: python3 -u tools-src/tools/yt_stats.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yt-stats
+          path: stats/yt_stats.csv

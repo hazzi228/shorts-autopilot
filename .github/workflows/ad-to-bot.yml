@@ -28,7 +28,7 @@ jobs:
           import json, sys, engine, tg_notify
           ads = json.load(open("ads.json", encoding="utf-8"))
           state = json.load(open("state.json", encoding="utf-8"))
-          sc = ads[state.get("ads_done", 0) % len(ads)]
+          sc = next(a for a in ads if a["id"] not in state.get("ads_used", []))
           engine.build(sc, "work/video.mp4", "work")
           n = tg_notify.send_ad("work/video.mp4", sc, print, head="🧪 Проверка: так будет приходить каждая реклама Playerok (" + sc["yt_title"] + ")")
           sys.exit(0 if n else 1)

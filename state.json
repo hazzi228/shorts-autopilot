@@ -156,5 +156,12 @@
     "internet-5",
     "internet-6",
     "internet-7"
+  ],
+  "ads_used": [
+    "ad-diablo-auction",
+    "ad-eve-battle",
+    "ad-second-life",
+    "ad-entropia-asteroid",
+    "ad-steam-fee"
   ]
 }
