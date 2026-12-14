@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:FreeWorkFeed/4270",
-  "tg:workk_on/19127",
-  "tg:zakazy_freelance/79032",
-  "tg:zakazy_freelance/79033",
   "rss:https://www.fl.ru/projects/5528977/proekt-po-ventilyatsii-i-konditsionirovaniyu-dlya-kvartiryi.html",
   "tg:zakazy_freelance/79034",
   "tg:zakazy_freelance/79035",
@@ -4999,7 +4995,11 @@
   "tg:frilancekomfort/14555",
   "tg:FrWork3/16519",
   "tg:FrWork3/16520",
-  "tg:freelancce/17105"
+  "tg:freelancce/17105",
+  "tg:FreelanceBay/16991",
+  "tg:FrWork3/16521",
+  "tg:frilancekomfort/14556",
+  "tg:freelancce/17106"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
