@@ -1,8 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528973/raschet-metallokonstruktsiy-zok.html",
-  "tg:zakazy_freelance/79029",
-  "rss:https://www.fl.ru/projects/5528975/sovmestnaya-tablitsa-uchta-zayavok-i-zatrat-po-azs.html",
   "tg:zakazy_freelance/79030",
   "tg:program_job/6728",
   "tg:zakazy_it/373",
@@ -4999,7 +4996,10 @@
   "tg:freelancce/17101",
   "tg:freelancce/17102",
   "tg:program_job/7271",
-  "tg:freelancce/17103"
+  "tg:freelancce/17103",
+  "tg:program_job/7272",
+  "tg:frilancekomfort/14554",
+  "tg:program_job/7273"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5412,7 +5412,8 @@
   "da94c19c83760b7e7a6392ba15f85a6b",
   "f6d3470bbbf63abf37a1209927c69298",
   "01aeffa1b489cabd4314bbda543ee0a4",
-  "8a58f526269a2334b1865c6a58d9542f"
+  "8a58f526269a2334b1865c6a58d9542f",
+  "90ccf2b16f3ec5cef890ac9cb82410bb"
  ],
  "chat_ids": [
   "8301728829"
