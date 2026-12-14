@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:freelancetaverna/4163",
-  "tg:zakazy_freelance/79038",
-  "tg:onlinevakansii/10801",
-  "rss:https://www.fl.ru/projects/5528978/avitolog-s-keysom-po-byitovkam--moskva-i-mo.html",
   "rss:https://www.fl.ru/projects/5528979/kompleksnaya-konsultatsiya-po-reklame-v-telegram-i-maks.html",
   "tg:zakazy_freelance/79039",
   "tg:zakazy_freelance/79040",
@@ -4999,7 +4995,11 @@
   "tg:sova_freelance/16973",
   "tg:sova_freelance/16974",
   "tg:program_job/7276",
-  "tg:FreelanceBay/16992"
+  "tg:FreelanceBay/16992",
+  "tg:program_job/7277",
+  "tg:freelancce/17107",
+  "tg:FreelanceBay/16993",
+  "tg:frilancekomfort/14557"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
