@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79052",
-  "tg:zakazy_it/374",
   "tg:zakazy_freelance/79053",
   "tg:sova_freelance/16752",
   "tg:workk_on/19129",
@@ -4999,7 +4997,9 @@
   "tg:program_job/7285",
   "tg:program_job/7286",
   "tg:FrWork3/16525",
-  "tg:sova_freelance/16977"
+  "tg:sova_freelance/16977",
+  "tg:program_job/7287",
+  "tg:freelancce/17111"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
