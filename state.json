@@ -153,7 +153,7 @@
     "microwave-grid",
     "reboot-phone"
   ],
-  "ads_done": 44,
+  "ads_done": 45,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -169,6 +169,7 @@
     "ad-second-life",
     "ad-entropia-asteroid",
     "ad-steam-fee",
-    "ad-runescape-trade"
+    "ad-runescape-trade",
+    "ad-norrath-economy"
   ]
 }
