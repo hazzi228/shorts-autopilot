@@ -1,6 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79077",
   "rss:https://www.fl.ru/projects/5529001/tehnicheskoe-zadanie-na-razrabotku-vizitki-dlya-avtoservisa.html",
   "rss:https://www.fl.ru/projects/5529004/trebuetsya-biznes-analitik-dlya-audita-i-optimizatsii-biznes-protsessov-zavoda-jbi-bpmn-20.html",
   "rss:https://www.fl.ru/projects/5529000/dlya-uyuta-v-dome.html",
@@ -4999,7 +4998,8 @@
   "tg:program_job/7306",
   "tg:freelancce/17124",
   "tg:freelancce/17125",
-  "tg:program_job/7307"
+  "tg:program_job/7307",
+  "tg:freelancce/17126"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
