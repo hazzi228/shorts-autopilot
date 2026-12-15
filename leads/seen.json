@@ -1,8 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528998/marketingovoe-issledovanie-deystvuyuschih-klientov.html",
-  "tg:FreelanceBay/16766",
-  "tg:zakazy_freelance/79072",
   "tg:zakazy_freelance/79073",
   "tg:zakazy_freelance/79074",
   "tg:zakazy_freelance/79075",
@@ -4999,7 +4996,10 @@
   "tg:program_job/7302",
   "tg:program_job/7303",
   "tg:program_job/7304",
-  "tg:freelancce/17121"
+  "tg:freelancce/17121",
+  "tg:FrWork3/16530",
+  "tg:FreelanceBay/17003",
+  "tg:freelancce/17122"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
