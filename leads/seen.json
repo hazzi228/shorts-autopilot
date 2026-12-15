@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79056",
-  "tg:theyseeku/40391",
   "tg:zakazy_freelance/79057",
   "tg:zakazy_freelance/79058",
   "tg:zakazy_freelance/79059",
@@ -4999,7 +4997,9 @@
   "tg:program_job/7289",
   "tg:program_job/7290",
   "tg:frilancekomfort/14559",
-  "tg:program_job/7291"
+  "tg:program_job/7291",
+  "tg:FreelanceBay/16996",
+  "tg:freelancce/17113"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
