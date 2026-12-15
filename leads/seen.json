@@ -1,9 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528997/otparivatel.html",
-  "tg:zakazy_freelance/79068",
-  "tg:FreeWorkFeed/4272",
-  "tg:zakazy_freelance/79069",
   "tg:theyseeku/40393",
   "tg:zakazy_freelance/79070",
   "rss:https://www.fl.ru/projects/5528999/ischu-spetsialista-dlya-nastroyki-ai-voice-changer-rvc-dlya-zvonkov-v-telegram.html",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7298",
   "tg:digitaltender/5679",
   "tg:program_job/7299",
-  "tg:FreelanceBay/17001"
+  "tg:FreelanceBay/17001",
+  "tg:FrWork3/16529",
+  "tg:program_job/7300",
+  "tg:program_job/7301",
+  "tg:freelancce/17120"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
