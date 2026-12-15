@@ -1,10 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5528989/moushn-dizayner-dlya-reklamnyih-videostoek--rolik-510-sekund.html",
-  "rss:https://www.fl.ru/projects/5528991/podgotovka-prezentatsiy-i-kataloga-po-konveyernomu-oborudovaniyu.html",
-  "rss:https://www.fl.ru/projects/5528992/buklet-dlya-pechati-otredaktirovat-.html",
-  "rss:https://www.fl.ru/projects/5528994/razrabotka-prilojeniya-dlya-pk-na-baze-gstreamer.html",
-  "rss:https://www.fl.ru/projects/5528996/proekt-angara-raschet-metallokonstruktsii.html",
   "rss:https://www.fl.ru/projects/5528997/otparivatel.html",
   "tg:zakazy_freelance/79068",
   "tg:FreeWorkFeed/4272",
@@ -4999,7 +4994,12 @@
   "tg:frilancekomfort/14563",
   "tg:FreelanceBay/17000",
   "tg:digitaltender/5677",
-  "tg:freelancce/17119"
+  "tg:freelancce/17119",
+  "tg:digitaltender/5678",
+  "tg:program_job/7298",
+  "tg:digitaltender/5679",
+  "tg:program_job/7299",
+  "tg:FreelanceBay/17001"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
