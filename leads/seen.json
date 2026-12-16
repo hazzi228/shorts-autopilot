@@ -1,11 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79091",
-  "tg:program_job/6735",
-  "tg:zakazy_freelance/79092",
-  "tg:workk_on/19133",
-  "tg:zakazy_freelance/79093",
-  "tg:FreeWorkFeed/4273",
   "rss:https://www.fl.ru/projects/5521502/ischem-devops-injenera-dlya-sozdaniya-testovogo-stenda-virtualnyih-android-ustroystv.html",
   "tg:zakazy_freelance/79094",
   "tg:zakazy_freelance/79095",
@@ -4999,7 +4993,13 @@
   "tg:sova_freelance/16988",
   "tg:sova_freelance/16989",
   "tg:freelancce/17133",
-  "tg:program_job/7311"
+  "tg:program_job/7311",
+  "tg:rabotka_zdes/13651",
+  "tg:FrWork3/16534",
+  "tg:program_job/7312",
+  "tg:program_job/7313",
+  "tg:freelancce/17134",
+  "tg:program_job/7314"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
