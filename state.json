@@ -155,7 +155,7 @@
     "keypad-numbers",
     "code-21"
   ],
-  "ads_done": 45,
+  "ads_done": 46,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -172,6 +172,7 @@
     "ad-entropia-asteroid",
     "ad-steam-fee",
     "ad-runescape-trade",
-    "ad-norrath-economy"
+    "ad-norrath-economy",
+    "ad-cs-arms-deal"
   ]
 }
