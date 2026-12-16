@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:freelancce/16719",
-  "rss:https://www.fl.ru/projects/5529018/razrabotka-ai-payplayna-ii-agentov-dlya-polnogo-tsikla-sozdaniya-youtube-video.html",
-  "tg:theyseeku/40400",
-  "tg:FrWork3/16332",
   "tg:zakazy_freelance/79103",
   "tg:FreelanceBay/16767",
   "tg:zakazy_freelance/79104",
@@ -4999,7 +4995,11 @@
   "tg:frilancekomfort/14570",
   "tg:program_job/7320",
   "tg:freelancce/17136",
-  "tg:program_job/7321"
+  "tg:program_job/7321",
+  "tg:program_job/7322",
+  "tg:program_job/7323",
+  "tg:program_job/7324",
+  "tg:program_job/7325"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5416,7 +5416,8 @@
   "90ccf2b16f3ec5cef890ac9cb82410bb",
   "221f91811530a6ee9a4c1a4d3ac04e79",
   "1f1276b0486b1c707864295558681a84",
-  "643319672dc54eb0bb3604aa92d5cad5"
+  "643319672dc54eb0bb3604aa92d5cad5",
+  "dc855f55ca8a1f3eb5b433ca22fab665"
  ],
  "chat_ids": [
   "8301728829"
