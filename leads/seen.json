@@ -1,6 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529000/dlya-uyuta-v-dome.html",
   "rss:https://www.fl.ru/projects/5529002/zapusk-i-vedenie-kontekstnoy-reklamyi-v-yandeksdirekte-s-uchetom-sezonnosti-sprosa-v2v-i-v2s.html",
   "tg:zakazy_freelance/79078",
   "tg:zakazy_freelance/79079",
@@ -4999,7 +4998,8 @@
   "tg:program_job/7307",
   "tg:freelancce/17126",
   "tg:frilancekomfort/14564",
-  "tg:frilancekomfort/14565"
+  "tg:frilancekomfort/14565",
+  "tg:program_job/7308"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5414,7 +5414,8 @@
   "01aeffa1b489cabd4314bbda543ee0a4",
   "8a58f526269a2334b1865c6a58d9542f",
   "90ccf2b16f3ec5cef890ac9cb82410bb",
-  "221f91811530a6ee9a4c1a4d3ac04e79"
+  "221f91811530a6ee9a4c1a4d3ac04e79",
+  "1f1276b0486b1c707864295558681a84"
  ],
  "chat_ids": [
   "8301728829"
