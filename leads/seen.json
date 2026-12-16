@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:FrWork3/16331",
-  "tg:zakazy_freelance/79085",
-  "tg:zakazy_freelance/79086",
-  "tg:zakazy_freelance/79087",
-  "rss:https://www.fl.ru/projects/5529010/nujen-gotovyiy-ishodnik---skript-.html",
   "tg:zakazy_freelance/79088",
   "tg:zakazy_freelance/79089",
   "tg:freelancce/16718",
@@ -4999,7 +4994,12 @@
   "tg:freelancce/17129",
   "tg:sova_freelance/16984",
   "tg:program_job/7309",
-  "tg:freelancce/17130"
+  "tg:freelancce/17130",
+  "tg:rabotka_zdes/13650",
+  "tg:FrWork3/16533",
+  "tg:program_job/7310",
+  "tg:freelancce/17131",
+  "tg:sova_freelance/16985"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5415,7 +5415,8 @@
   "8a58f526269a2334b1865c6a58d9542f",
   "90ccf2b16f3ec5cef890ac9cb82410bb",
   "221f91811530a6ee9a4c1a4d3ac04e79",
-  "1f1276b0486b1c707864295558681a84"
+  "1f1276b0486b1c707864295558681a84",
+  "643319672dc54eb0bb3604aa92d5cad5"
  ],
  "chat_ids": [
   "8301728829"
