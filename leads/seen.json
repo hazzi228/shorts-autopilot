@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:theyseeku/40397",
-  "tg:zakazy_freelance/79090",
-  "rss:https://www.fl.ru/projects/5529012/korrektirovka-dashborda.html",
-  "tg:onlinevakansii/10804",
   "tg:zakazy_freelance/79091",
   "tg:program_job/6735",
   "tg:zakazy_freelance/79092",
@@ -4999,7 +4995,11 @@
   "tg:frilancekomfort/14569",
   "tg:freelancce/17132",
   "tg:sova_freelance/16987",
-  "tg:FreelanceBay/17008"
+  "tg:FreelanceBay/17008",
+  "tg:sova_freelance/16988",
+  "tg:sova_freelance/16989",
+  "tg:freelancce/17133",
+  "tg:program_job/7311"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
