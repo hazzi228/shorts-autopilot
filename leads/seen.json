@@ -1,11 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79098",
-  "tg:zakazy_freelance/79099",
-  "tg:zakazy_freelance/79100",
-  "tg:zakazy_freelance/79101",
-  "tg:zakazy_it/376",
-  "tg:zakazy_freelance/79102",
   "tg:freelancce/16719",
   "rss:https://www.fl.ru/projects/5529018/razrabotka-ai-payplayna-ii-agentov-dlya-polnogo-tsikla-sozdaniya-youtube-video.html",
   "tg:theyseeku/40400",
@@ -4999,7 +4993,13 @@
   "tg:FreelanceBay/17009",
   "tg:program_job/7316",
   "tg:program_job/7317",
-  "tg:freelancce/17135"
+  "tg:freelancce/17135",
+  "tg:program_job/7318",
+  "tg:program_job/7319",
+  "tg:frilancekomfort/14570",
+  "tg:program_job/7320",
+  "tg:freelancce/17136",
+  "tg:program_job/7321"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
