@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_it/375",
-  "tg:theyseeku/40395",
-  "tg:program_job/6734",
   "tg:zakazy_freelance/79083",
   "rss:https://www.fl.ru/projects/5529008/organizatsiya-protsessa-polucheniya-pozitsii-v-kompanii-rabota.html",
   "tg:zakazy_freelance/79084",
@@ -4999,7 +4996,10 @@
   "tg:sova_freelance/16982",
   "tg:freelancce/17128",
   "tg:FreelanceBay/17006",
-  "tg:FrWork3/16532"
+  "tg:FrWork3/16532",
+  "tg:sova_freelance/16983",
+  "tg:FreelanceBay/17007",
+  "tg:freelancce/17129"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
