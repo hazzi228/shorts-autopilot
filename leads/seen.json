@@ -1,14 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79127",
-  "tg:zakazy_freelance/79128",
-  "tg:zakazy_freelance/79129",
-  "tg:theyseeku/40405",
-  "tg:freelancce/16721",
-  "tg:FrWork3/16334",
-  "tg:zakazy_freelance/79130",
-  "tg:zakazy_freelance/79131",
-  "tg:program_job/6736",
   "tg:zakazy_freelance/79132",
   "tg:program_job/6737",
   "tg:zakazy_freelance/79133",
@@ -4999,7 +4990,16 @@
   "tg:program_job/7331",
   "tg:program_job/7332",
   "tg:program_job/7333",
-  "tg:freelancce/17145"
+  "tg:freelancce/17145",
+  "tg:sova_freelance/16995",
+  "tg:program_job/7334",
+  "tg:program_job/7335",
+  "tg:program_job/7336",
+  "tg:freelancce/17146",
+  "tg:sova_freelance/16996",
+  "tg:sova_freelance/16997",
+  "tg:sova_freelance/16998",
+  "tg:FreelanceBay/17016"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5419,7 +5419,8 @@
   "643319672dc54eb0bb3604aa92d5cad5",
   "dc855f55ca8a1f3eb5b433ca22fab665",
   "b166d2fca7140ed02c96272d00f93f69",
-  "d8d2a9c9eaaa9d10e514696996ddf0a0"
+  "d8d2a9c9eaaa9d10e514696996ddf0a0",
+  "b871d5203383d565b3617ec1c73f295a"
  ],
  "chat_ids": [
   "8301728829"
