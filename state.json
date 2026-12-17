@@ -154,7 +154,8 @@
     "reboot-phone",
     "keypad-numbers",
     "code-21",
-    "delete-system32"
+    "delete-system32",
+    "forbidden-folder-con"
   ],
   "ads_done": 46,
   "series_done": [
