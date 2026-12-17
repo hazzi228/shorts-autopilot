@@ -1,11 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79136",
-  "tg:theyseeku/40406",
-  "tg:zakazy_freelance/79137",
-  "tg:zakazy_freelance/79138",
-  "tg:zakazy_freelance/79139",
-  "tg:zakazy_freelance/79140",
   "tg:zakazy_freelance/79141",
   "tg:zakazy_freelance/79142",
   "tg:zakazy_it/378",
@@ -4999,7 +4993,13 @@
   "tg:program_job/7339",
   "tg:program_job/7340",
   "tg:program_job/7341",
-  "tg:frilancekomfort/14576"
+  "tg:frilancekomfort/14576",
+  "tg:sova_freelance/16999",
+  "tg:FrWork3/16542",
+  "tg:rabotka_zdes/13652",
+  "tg:freelancce/17148",
+  "tg:sova_freelance/17000",
+  "tg:program_job/7342"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
