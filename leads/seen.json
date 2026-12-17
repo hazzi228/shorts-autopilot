@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79133",
-  "rss:https://www.fl.ru/projects/5529030/seo-prodvijenie-.html",
-  "tg:zakazy_freelance/79134",
-  "tg:program_job/6738",
-  "tg:zakazy_freelance/79135",
   "tg:zakazy_freelance/79136",
   "tg:theyseeku/40406",
   "tg:zakazy_freelance/79137",
@@ -4999,7 +4994,12 @@
   "tg:sova_freelance/16998",
   "tg:FreelanceBay/17016",
   "tg:program_job/7337",
-  "tg:program_job/7338"
+  "tg:program_job/7338",
+  "tg:freelancce/17147",
+  "tg:program_job/7339",
+  "tg:program_job/7340",
+  "tg:program_job/7341",
+  "tg:frilancekomfort/14576"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5420,7 +5420,9 @@
   "dc855f55ca8a1f3eb5b433ca22fab665",
   "b166d2fca7140ed02c96272d00f93f69",
   "d8d2a9c9eaaa9d10e514696996ddf0a0",
-  "b871d5203383d565b3617ec1c73f295a"
+  "b871d5203383d565b3617ec1c73f295a",
+  "89e6b807998f337176b5be8bfeb2b055",
+  "a0360d25bd24846e8973e49ba5688e15"
  ],
  "chat_ids": [
   "8301728829"
