@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79132",
-  "tg:program_job/6737",
   "tg:zakazy_freelance/79133",
   "rss:https://www.fl.ru/projects/5529030/seo-prodvijenie-.html",
   "tg:zakazy_freelance/79134",
@@ -4999,7 +4997,9 @@
   "tg:sova_freelance/16996",
   "tg:sova_freelance/16997",
   "tg:sova_freelance/16998",
-  "tg:FreelanceBay/17016"
+  "tg:FreelanceBay/17016",
+  "tg:program_job/7337",
+  "tg:program_job/7338"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
