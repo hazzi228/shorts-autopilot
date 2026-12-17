@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79122",
-  "tg:theyseeku/40404",
   "tg:zakazy_freelance/79123",
   "rss:https://www.fl.ru/projects/5529022/prozvonit-bazu-kontaktov.html",
   "rss:https://www.fl.ru/projects/5529023/php-razrabotchik-laravel---backend-razrabotchik--integratsii-i-parseryi.html",
@@ -4999,7 +4997,9 @@
   "tg:FreelanceBay/17014",
   "tg:freelancce/17143",
   "tg:FrWork3/16540",
-  "tg:sova_freelance/16993"
+  "tg:sova_freelance/16993",
+  "tg:freelancce/17144",
+  "tg:program_job/7330"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
