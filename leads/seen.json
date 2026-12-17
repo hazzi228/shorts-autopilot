@@ -1,11 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79141",
-  "tg:zakazy_freelance/79142",
-  "tg:zakazy_it/378",
-  "tg:theyseeku/40407",
-  "tg:freelancce/16722",
-  "tg:program_job/6739",
   "tg:zakazy_freelance/79143",
   "tg:zakazy_freelance/79144",
   "rss:https://www.fl.ru/projects/5529039/nastroit-zamenu-golosa-i-litsa-na-strime.html",
@@ -4999,7 +4993,13 @@
   "tg:rabotka_zdes/13652",
   "tg:freelancce/17148",
   "tg:sova_freelance/17000",
-  "tg:program_job/7342"
+  "tg:program_job/7342",
+  "tg:FreelanceBay/17017",
+  "tg:webfrl/3197",
+  "tg:rabotka_zdes/13653",
+  "tg:FreelanceBay/17018",
+  "tg:freelancce/17149",
+  "tg:program_job/7343"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
