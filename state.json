@@ -157,7 +157,7 @@
     "delete-system32",
     "forbidden-folder-con"
   ],
-  "ads_done": 46,
+  "ads_done": 47,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -175,6 +175,7 @@
     "ad-steam-fee",
     "ad-runescape-trade",
     "ad-norrath-economy",
-    "ad-cs-arms-deal"
+    "ad-cs-arms-deal",
+    "ad-steam-trade-hold"
   ]
 }
