@@ -1,10 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529023/php-razrabotchik-laravel---backend-razrabotchik--integratsii-i-parseryi.html",
-  "tg:zakazy_freelance/79124",
-  "tg:zakazy_freelance/79125",
-  "tg:zakazy_freelance/79126",
-  "tg:onlinevakansii/10805",
   "tg:zakazy_freelance/79127",
   "tg:zakazy_freelance/79128",
   "tg:zakazy_freelance/79129",
@@ -4999,7 +4994,12 @@
   "tg:freelancce/17144",
   "tg:program_job/7330",
   "tg:sova_freelance/16994",
-  "tg:FreelanceBay/17015"
+  "tg:FreelanceBay/17015",
+  "tg:FrWork3/16541",
+  "tg:program_job/7331",
+  "tg:program_job/7332",
+  "tg:program_job/7333",
+  "tg:freelancce/17145"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
