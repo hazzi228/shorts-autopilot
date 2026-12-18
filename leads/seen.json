@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:program_job/6741",
-  "tg:zakazy_freelance/79171",
-  "tg:program_job/6742",
-  "tg:zakazy_freelance/79172",
-  "tg:zakazy_freelance/79173",
   "tg:zakazy_freelance/79174",
   "tg:frilancekomfort/14409",
   "tg:zakazy_freelance/79258",
@@ -4999,7 +4994,12 @@
   "tg:FreelanceBay/17025",
   "tg:freelancce/17158",
   "tg:program_job/7351",
-  "tg:frilancekomfort/14581"
+  "tg:frilancekomfort/14581",
+  "tg:program_job/7352",
+  "tg:sova_freelance/17005",
+  "tg:FrWork3/16547",
+  "tg:frilancekomfort/14582",
+  "tg:program_job/7353"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5423,7 +5423,8 @@
   "b871d5203383d565b3617ec1c73f295a",
   "89e6b807998f337176b5be8bfeb2b055",
   "a0360d25bd24846e8973e49ba5688e15",
-  "ae284b9117e623a2510bb59103ffe63c"
+  "ae284b9117e623a2510bb59103ffe63c",
+  "ed2b6bd6d99fce5e6d9573634de26ee5"
  ],
  "chat_ids": [
   "8301728829"
