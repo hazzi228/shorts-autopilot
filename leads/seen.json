@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:program_job/6740",
-  "rss:https://www.fl.ru/projects/5529020/redizayn-sayta-badyi.html",
-  "rss:https://www.fl.ru/projects/5529046/issledovanie-rekurrentnyih-transformer-enkoderov-dlya-tekstovyih-embeddingov.html",
   "rss:https://www.fl.ru/projects/5529045/nastroit-yandeks-direkt-za-protsent-i-ponyat-prichinu-blokirovok-akkauntov.html",
   "rss:https://www.fl.ru/projects/5529029/pomosch-v-registratsii-i-nastroyke-cloud-code.html",
   "tg:zakazy_freelance/79169",
@@ -4999,7 +4996,10 @@
   "tg:FrWork3/16546",
   "tg:FreelanceBay/17024",
   "tg:freelancce/17156",
-  "tg:frilancekomfort/14580"
+  "tg:frilancekomfort/14580",
+  "tg:program_job/7350",
+  "tg:sova_freelance/17004",
+  "tg:freelancce/17157"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
