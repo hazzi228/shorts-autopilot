@@ -159,7 +159,7 @@
     "atm-card-first",
     "swipe-apps-battery"
   ],
-  "ads_done": 47,
+  "ads_done": 48,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -178,6 +178,7 @@
     "ad-runescape-trade",
     "ad-norrath-economy",
     "ad-cs-arms-deal",
-    "ad-steam-trade-hold"
+    "ad-steam-trade-hold",
+    "ad-wow-token"
   ]
 }
