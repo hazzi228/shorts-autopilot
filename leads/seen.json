@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79270",
-  "tg:zakazy_freelance/79271",
-  "tg:zakazy_freelance/79272",
-  "tg:zakazy_freelance/79273",
   "tg:zakazy_freelance/79274",
   "tg:zakazy_freelance/79275",
   "tg:zakazy_freelance/79276",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7358",
   "tg:program_job/7359",
   "tg:program_job/7360",
-  "tg:freelancce/17161"
+  "tg:freelancce/17161",
+  "tg:FreelanceBay/17027",
+  "tg:program_job/7361",
+  "tg:FrWork3/16549",
+  "tg:program_job/7362"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
