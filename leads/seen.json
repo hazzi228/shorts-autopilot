@@ -1,9 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529045/nastroit-yandeks-direkt-za-protsent-i-ponyat-prichinu-blokirovok-akkauntov.html",
-  "rss:https://www.fl.ru/projects/5529029/pomosch-v-registratsii-i-nastroyke-cloud-code.html",
-  "tg:zakazy_freelance/79169",
-  "tg:zakazy_freelance/79170",
   "tg:program_job/6741",
   "tg:zakazy_freelance/79171",
   "tg:program_job/6742",
@@ -4999,7 +4995,11 @@
   "tg:frilancekomfort/14580",
   "tg:program_job/7350",
   "tg:sova_freelance/17004",
-  "tg:freelancce/17157"
+  "tg:freelancce/17157",
+  "tg:FreelanceBay/17025",
+  "tg:freelancce/17158",
+  "tg:program_job/7351",
+  "tg:frilancekomfort/14581"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
