@@ -157,7 +157,8 @@
     "delete-system32",
     "forbidden-folder-con",
     "atm-card-first",
-    "swipe-apps-battery"
+    "swipe-apps-battery",
+    "iphone-back-tap"
   ],
   "ads_done": 48,
   "series_done": [
