@@ -1,6 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529049/sovmestit-odnu-iz-neskolkih-gruppovyih-pohojih-foto-s-meropriyatiya-chtobyi-u-vseh-byili-vidnyi-litsa.html",
   "rss:https://www.fl.ru/projects/5529063/birja-avto-zapchastey.html",
   "rss:https://www.fl.ru/projects/5529031/formatirovanie-oformlenie-po-usloviyam-universiteta-mastrer-tezisa-i-proverka-na-antiplagiat.html",
   "rss:https://www.fl.ru/projects/5529053/razrabotka-stu.html",
@@ -4999,7 +4998,8 @@
   "tg:freelancce/17169",
   "tg:program_job/7370",
   "tg:sova_freelance/17010",
-  "tg:program_job/7371"
+  "tg:program_job/7371",
+  "tg:program_job/7372"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5427,7 +5427,8 @@
   "ed2b6bd6d99fce5e6d9573634de26ee5",
   "12d9ab2f9e64d243fa572709d86c82c5",
   "a7fecd9a821029eaac79014ccf69a191",
-  "758e239c8a189a13bc825f4d0c42e245"
+  "758e239c8a189a13bc825f4d0c42e245",
+  "dae9953984acbe985aab49a3d9b998cb"
  ],
  "chat_ids": [
   "8301728829"
