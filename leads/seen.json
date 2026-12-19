@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:digitaltender/5622",
-  "tg:program_job/6743",
-  "tg:freelancce/16724",
-  "tg:getwork25/5114",
   "tg:zakazy_freelance/79287",
   "rss:https://www.fl.ru/projects/5529055/zapis-golosa-na-russkom-yazyike--138-korotkih-fraz.html",
   "rss:https://www.fl.ru/projects/5529061/sozdanie-logotipa.html",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7369",
   "tg:FreelanceBay/17030",
   "tg:freelancce/17166",
-  "tg:FreelanceBay/17032"
+  "tg:FreelanceBay/17032",
+  "tg:FrWork3/16550",
+  "tg:sova_freelance/17008",
+  "tg:freelancce/17167",
+  "tg:frilancekomfort/14586"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
