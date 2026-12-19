@@ -1,7 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529063/birja-avto-zapchastey.html",
-  "rss:https://www.fl.ru/projects/5529031/formatirovanie-oformlenie-po-usloviyam-universiteta-mastrer-tezisa-i-proverka-na-antiplagiat.html",
   "rss:https://www.fl.ru/projects/5529053/razrabotka-stu.html",
   "rss:https://www.fl.ru/projects/5529059/nastroyka-zaschischnnogo-podklyucheniya-na-ubuntu-vps-timeweb.html",
   "rss:https://www.fl.ru/projects/5529060/ischem-targetologa-po-vk-reklame.html",
@@ -4999,7 +4997,9 @@
   "tg:program_job/7370",
   "tg:sova_freelance/17010",
   "tg:program_job/7371",
-  "tg:program_job/7372"
+  "tg:program_job/7372",
+  "tg:sova_freelance/17011",
+  "tg:sova_freelance/17012"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
