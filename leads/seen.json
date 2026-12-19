@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79289",
-  "tg:rabotka_zdes/13616",
-  "rss:https://www.fl.ru/projects/5529057/sozdat-baner-.html",
-  "rss:https://www.fl.ru/projects/5529040/sozdat-prostoy-proekt-v-figma.html",
   "rss:https://www.fl.ru/projects/5529058/sozdat-ai-reels-o-kottedjnom-poslke--opublikovat-v-sotssetyah--3-000-.html",
   "tg:zakazy_freelance/79290",
   "rss:https://www.fl.ru/projects/5529047/pokupayu-promokodyi-kuper-75-ot-1000r-iz-sberbanka-.html",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7373",
   "tg:FrWork3/16551",
   "tg:FreelanceBay/17034",
-  "tg:freelancce/17170"
+  "tg:freelancce/17170",
+  "tg:sova_freelance/17013",
+  "tg:FreelanceBay/17035",
+  "tg:program_job/7374",
+  "tg:freelancce/17171"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
