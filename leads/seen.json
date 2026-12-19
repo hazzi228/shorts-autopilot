@@ -1,9 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529053/razrabotka-stu.html",
-  "rss:https://www.fl.ru/projects/5529059/nastroyka-zaschischnnogo-podklyucheniya-na-ubuntu-vps-timeweb.html",
-  "rss:https://www.fl.ru/projects/5529060/ischem-targetologa-po-vk-reklame.html",
-  "rss:https://www.fl.ru/projects/5529056/napisat-poisk-na-sayte.html",
   "tg:zakazy_freelance/79289",
   "tg:rabotka_zdes/13616",
   "rss:https://www.fl.ru/projects/5529057/sozdat-baner-.html",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7371",
   "tg:program_job/7372",
   "tg:sova_freelance/17011",
-  "tg:sova_freelance/17012"
+  "tg:sova_freelance/17012",
+  "tg:program_job/7373",
+  "tg:FrWork3/16551",
+  "tg:FreelanceBay/17034",
+  "tg:freelancce/17170"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
