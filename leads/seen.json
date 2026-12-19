@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79287",
-  "rss:https://www.fl.ru/projects/5529055/zapis-golosa-na-russkom-yazyike--138-korotkih-fraz.html",
   "rss:https://www.fl.ru/projects/5529061/sozdanie-logotipa.html",
   "rss:https://www.fl.ru/projects/5529050/dizayn-interera-nebolshogo-salona-krasotyi.html",
   "tg:zakazy_freelance/79288",
@@ -4999,7 +4997,9 @@
   "tg:FrWork3/16550",
   "tg:sova_freelance/17008",
   "tg:freelancce/17167",
-  "tg:frilancekomfort/14586"
+  "tg:frilancekomfort/14586",
+  "tg:FreelanceBay/17033",
+  "tg:freelancce/17168"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
