@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79285",
-  "rss:https://www.fl.ru/projects/5529064/sozdanie-multika-s-pomoschyu-ii.html",
   "tg:zakazy_freelance/79286",
   "tg:digitaltender/5622",
   "tg:program_job/6743",
@@ -4999,7 +4997,9 @@
   "tg:program_job/7367",
   "tg:freelancce/17165",
   "tg:program_job/7368",
-  "tg:program_job/7369"
+  "tg:program_job/7369",
+  "tg:FreelanceBay/17030",
+  "tg:freelancce/17166"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
