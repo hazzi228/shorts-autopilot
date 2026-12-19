@@ -161,7 +161,7 @@
     "iphone-back-tap",
     "samsung-battery-protect"
   ],
-  "ads_done": 48,
+  "ads_done": 49,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -181,6 +181,7 @@
     "ad-norrath-economy",
     "ad-cs-arms-deal",
     "ad-steam-trade-hold",
-    "ad-wow-token"
+    "ad-wow-token",
+    "ad-tf2-hats"
   ]
 }
