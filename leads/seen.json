@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79307",
-  "tg:zakazy_freelance/79308",
   "rss:https://www.fl.ru/projects/5529075/obnovit-dizayn-hendera-dlya-kraftovyih-myasnyih-chipsov-djerok.html",
   "rss:https://www.fl.ru/projects/5529073/perepechatat-tekst-s-sozdaniem-elementarnyih-stranits.html",
   "rss:https://www.fl.ru/projects/5529074/kontent-zavod-na-ii-avtomatizatsii.html",
@@ -4999,7 +4997,9 @@
   "tg:sova_freelance/17021",
   "tg:freelancce/17183",
   "tg:program_job/7387",
-  "tg:FrWork3/16555"
+  "tg:FrWork3/16555",
+  "tg:freelancce/17184",
+  "tg:FreelanceBay/17045"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
