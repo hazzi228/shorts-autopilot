@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79303",
-  "tg:freelance_zakazy/451716",
-  "tg:freelance_zakazy/451717",
-  "tg:freelance_zakazy/451718",
   "tg:freelance_zakazy/451719",
   "rss:https://www.fl.ru/projects/5529068/sayt-dlya-otelya.html",
   "rss:https://www.fl.ru/projects/5529071/nstroit-indeksatsiyu-saytov-v-gugle-i-yandekse.html",
@@ -4999,7 +4995,11 @@
   "tg:FrWork3/16553",
   "tg:sova_freelance/17017",
   "tg:sova_freelance/17018",
-  "tg:sova_freelance/17019"
+  "tg:sova_freelance/17019",
+  "tg:FreelanceBay/17042",
+  "tg:program_job/7384",
+  "tg:program_job/7385",
+  "tg:freelancce/17180"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5429,7 +5429,8 @@
   "a7fecd9a821029eaac79014ccf69a191",
   "758e239c8a189a13bc825f4d0c42e245",
   "dae9953984acbe985aab49a3d9b998cb",
-  "83a0f876678120819a0d81c30c43095c"
+  "83a0f876678120819a0d81c30c43095c",
+  "e997395e2f1147d105d2b94077137d4f"
  ],
  "chat_ids": [
   "8301728829"
