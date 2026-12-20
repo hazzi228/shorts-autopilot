@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:freelance_zakazy/451719",
-  "rss:https://www.fl.ru/projects/5529068/sayt-dlya-otelya.html",
-  "rss:https://www.fl.ru/projects/5529071/nstroit-indeksatsiyu-saytov-v-gugle-i-yandekse.html",
-  "rss:https://www.fl.ru/projects/5529072/nujen-dizayner-dlya-razrabotki-bannera-po-ortodontii-na-bilbord-.html",
   "tg:zakazy_freelance/79304",
   "tg:zakazy_freelance/79305",
   "tg:digitaltender/5626",
@@ -4999,7 +4995,11 @@
   "tg:FreelanceBay/17042",
   "tg:program_job/7384",
   "tg:program_job/7385",
-  "tg:freelancce/17180"
+  "tg:freelancce/17180",
+  "tg:program_job/7386",
+  "tg:sova_freelance/17020",
+  "tg:freelancce/17181",
+  "tg:FreelanceBay/17043"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
