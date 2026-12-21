@@ -1,7 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529086/razrabotka-logotipa-dlya-novogo-federalnogo-brenda-.html",
-  "tg:freelance_zakazy/451727",
   "tg:freelance_zakazy/451728",
   "tg:freelance_zakazy/451729",
   "tg:freelance_zakazy/451730",
@@ -4999,7 +4997,9 @@
   "tg:FrWork3/16560",
   "tg:sova_freelance/17032",
   "tg:freelancce/17195",
-  "tg:program_job/7401"
+  "tg:program_job/7401",
+  "tg:freelancce/17196",
+  "tg:program_job/7402"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5430,7 +5430,8 @@
   "758e239c8a189a13bc825f4d0c42e245",
   "dae9953984acbe985aab49a3d9b998cb",
   "83a0f876678120819a0d81c30c43095c",
-  "e997395e2f1147d105d2b94077137d4f"
+  "e997395e2f1147d105d2b94077137d4f",
+  "bc33dc1d8ecd3ab04f26b65b4e258ea2"
  ],
  "chat_ids": [
   "8301728829"
