@@ -165,7 +165,7 @@
     "keyboard-trackpad",
     "android-wifi-scanning"
   ],
-  "ads_done": 50,
+  "ads_done": 51,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -187,6 +187,7 @@
     "ad-steam-trade-hold",
     "ad-wow-token",
     "ad-tf2-hats",
-    "ad-ultima-ebay"
+    "ad-ultima-ebay",
+    "ad-skin-gambling-2016"
   ]
 }
