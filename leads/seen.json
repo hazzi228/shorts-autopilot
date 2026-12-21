@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:FreeWorkFeed/4276",
-  "tg:zakazy_freelance/79320",
-  "tg:zakazy_freelance/79321",
   "rss:https://www.fl.ru/projects/5529082/sozdanie-sayta.html",
   "tg:zakazy_freelance/79322",
   "tg:theyseeku/40414",
@@ -4999,7 +4996,10 @@
   "tg:rabotka_zdes/13658",
   "tg:program_job/7395",
   "tg:freelancce/17190",
-  "tg:sova_freelance/17027"
+  "tg:sova_freelance/17027",
+  "tg:frilancekomfort/14593",
+  "tg:frilancekomfort/14594",
+  "tg:FrWork3/16558"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
