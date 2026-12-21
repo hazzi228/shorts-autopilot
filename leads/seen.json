@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79313",
-  "tg:zakazy_freelance/79314",
-  "tg:zakazy_freelance/79315",
-  "tg:zakazy_freelance/79316",
-  "rss:https://www.fl.ru/projects/5529077/dizayn-kataloga.html",
   "rss:https://www.fl.ru/projects/5529079/prezentatsiya-dlya-klientov-na-modeli-moto-tehniki.html",
   "rss:https://www.fl.ru/projects/5529080/dorabotka-rmk-v-tipovoy-konfiguratsii-1s-ka-252788.html",
   "rss:https://www.fl.ru/projects/5529078/proverka-kachestva-python-servisa-integratsii-s-telegram.html",
@@ -4999,7 +4994,12 @@
   "tg:freelancce/17187",
   "tg:frilancekomfort/14590",
   "tg:FrWork3/16556",
-  "tg:FreelanceBay/17048"
+  "tg:FreelanceBay/17048",
+  "tg:rabotka_zdes/13656",
+  "tg:program_job/7390",
+  "tg:freelancce/17188",
+  "tg:sova_freelance/17022",
+  "tg:sova_freelance/17023"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
