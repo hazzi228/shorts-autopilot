@@ -162,7 +162,8 @@
     "samsung-battery-protect",
     "sos-five-presses",
     "calculator-swipe",
-    "keyboard-trackpad"
+    "keyboard-trackpad",
+    "android-wifi-scanning"
   ],
   "ads_done": 50,
   "series_done": [
