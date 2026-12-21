@@ -1,11 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529079/prezentatsiya-dlya-klientov-na-modeli-moto-tehniki.html",
-  "rss:https://www.fl.ru/projects/5529080/dorabotka-rmk-v-tipovoy-konfiguratsii-1s-ka-252788.html",
-  "rss:https://www.fl.ru/projects/5529078/proverka-kachestva-python-servisa-integratsii-s-telegram.html",
-  "tg:freelance_zakazy/451720",
-  "tg:freelance_zakazy/451721",
-  "tg:freelance_zakazy/451722",
   "tg:makingmoney/220",
   "tg:freelance_zakazy/451723",
   "tg:freelance_zakazy/451724",
@@ -4999,7 +4993,13 @@
   "tg:program_job/7390",
   "tg:freelancce/17188",
   "tg:sova_freelance/17022",
-  "tg:sova_freelance/17023"
+  "tg:sova_freelance/17023",
+  "tg:program_job/7391",
+  "tg:sova_freelance/17024",
+  "tg:program_job/7392",
+  "tg:program_job/7393",
+  "tg:FrWork3/16557",
+  "tg:FreelanceBay/17049"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
