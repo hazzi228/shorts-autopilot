@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79317",
-  "tg:zakazy_it/380",
-  "tg:sova_freelance/16759",
   "tg:zakazy_freelance/79318",
   "rss:https://www.fl.ru/projects/5529081/otrisovka-maketa-dizayna-sayta-.html",
   "tg:digitaltender/5628",
@@ -4999,7 +4996,10 @@
   "tg:freelancce/17189",
   "tg:frilancekomfort/14591",
   "tg:sova_freelance/17025",
-  "tg:program_job/7394"
+  "tg:program_job/7394",
+  "tg:frilancekomfort/14592",
+  "tg:sova_freelance/17026",
+  "tg:FreelanceBay/17050"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
