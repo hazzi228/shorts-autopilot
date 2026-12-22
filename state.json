@@ -164,7 +164,8 @@
     "calculator-swipe",
     "keyboard-trackpad",
     "android-wifi-scanning",
-    "iphone-significant-locations"
+    "iphone-significant-locations",
+    "full-page-screenshot"
   ],
   "ads_done": 51,
   "series_done": [
