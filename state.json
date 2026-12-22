@@ -165,7 +165,8 @@
     "keyboard-trackpad",
     "android-wifi-scanning",
     "iphone-significant-locations",
-    "full-page-screenshot"
+    "full-page-screenshot",
+    "wifi-qr-share"
   ],
   "ads_done": 52,
   "series_done": [
