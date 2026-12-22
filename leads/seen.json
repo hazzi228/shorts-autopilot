@@ -1,12 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79346",
-  "rss:https://www.fl.ru/projects/5529092/napisat-10-otzyivov.html",
-  "tg:frilancekomfort/14411",
-  "tg:zakazy_freelance/79347",
-  "tg:zakazy_it/381",
-  "tg:zakazy_freelance/79348",
-  "tg:zakazy_freelance/79349",
   "tg:freegolup/4480",
   "tg:zakazy_freelance/79350",
   "tg:FreelanceBay/16772",
@@ -4999,7 +4992,14 @@
   "tg:frilancekomfort/14598",
   "tg:freelancce/17203",
   "tg:program_job/7415",
-  "tg:FreelanceBay/17059"
+  "tg:FreelanceBay/17059",
+  "tg:program_job/7416",
+  "tg:program_job/7417",
+  "tg:program_job/7418",
+  "tg:freelancce/17204",
+  "tg:program_job/7419",
+  "tg:program_job/7420",
+  "tg:FrWork3/16566"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5437,7 +5437,8 @@
   "777e1693321461fe6e5e4539552044a3",
   "85198f6c57221701fe02bee886ce5f81",
   "5fa7c7c7585ba4d850b41b2e8e4f537d",
-  "98861ff615d6228da85c907afec604ca"
+  "98861ff615d6228da85c907afec604ca",
+  "79c1dbf1b78f6790d5e148f6cedb7078"
  ],
  "chat_ids": [
   "8301728829"
