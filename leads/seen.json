@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:digitaltender/5631",
-  "tg:zakazy_freelance/79355",
-  "tg:zakazy_freelance/79356",
   "rss:https://www.fl.ru/projects/5529071/provesti-audit-saytovlendingov.html",
   "tg:zakazy_freelance/79357",
   "tg:zakazy_freelance/79358",
@@ -4999,7 +4996,10 @@
   "tg:digitaltender/5688",
   "tg:FrWork3/16568",
   "tg:FrWork3/16569",
-  "tg:program_job/7422"
+  "tg:program_job/7422",
+  "tg:digitaltender/5689",
+  "tg:freelancce/17207",
+  "tg:digitaltender/5690"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
