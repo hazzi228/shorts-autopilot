@@ -1,12 +1,5 @@
 {
  "ids": [
-  "tg:freelance_zakazy/451731",
-  "tg:freelance_zakazy/451732",
-  "tg:freegolup/4461",
-  "rss:https://www.fl.ru/projects/5529090/blur-wheel-in-real-time-beamng-drive-3d-.html",
-  "tg:zakazy_freelance/79343",
-  "tg:program_job/6747",
-  "rss:https://www.fl.ru/projects/5529091/dizayn-crm-sistemyi.html",
   "rss:https://www.fl.ru/projects/5529089/scan-to-bim-zdaniya-stroeniya-i-soorujeniya-po-geodezii-na-gotovoy-tsmm-sp-333---srok-3-5-dney.html",
   "rss:https://www.fl.ru/projects/5529087/dizayn-kuhni-proekt-garnitura.html",
   "tg:zakazy_freelance/79344",
@@ -4999,7 +4992,14 @@
   "tg:sova_freelance/17036",
   "tg:freelancce/17201",
   "tg:program_job/7409",
-  "tg:FreelanceBay/17058"
+  "tg:FreelanceBay/17058",
+  "tg:program_job/7410",
+  "tg:program_job/7411",
+  "tg:sova_freelance/17037",
+  "tg:sova_freelance/17038",
+  "tg:FrWork3/16565",
+  "tg:freelancce/17202",
+  "tg:sova_freelance/17039"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5435,7 +5435,8 @@
   "571fb0d730155cdc5fea68fdfbb1c683",
   "d7bd64737a7a0642e7606aeaf958afa0",
   "777e1693321461fe6e5e4539552044a3",
-  "85198f6c57221701fe02bee886ce5f81"
+  "85198f6c57221701fe02bee886ce5f81",
+  "5fa7c7c7585ba4d850b41b2e8e4f537d"
  ],
  "chat_ids": [
   "8301728829"
