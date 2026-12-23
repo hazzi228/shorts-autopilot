@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79385",
-  "tg:zakazy_freelance/79386",
-  "rss:https://www.fl.ru/projects/5529114/posle-obnovleniya-divi-narushilis-nastroyki.html",
-  "rss:https://www.fl.ru/projects/5529115/nujno-v-horror-rolik-60-sekund-gramotno-rasstavit-muzyiku.html",
   "tg:zakazy_freelance/79387",
   "tg:zakazy_freelance/79388",
   "tg:zakazy_freelance/79389",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7435",
   "tg:FrWork3/16578",
   "tg:sova_freelance/17053",
-  "tg:freelancce/17220"
+  "tg:freelancce/17220",
+  "tg:program_job/7436",
+  "tg:program_job/7437",
+  "tg:freelancce/17221",
+  "tg:program_job/7438"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
