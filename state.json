@@ -166,7 +166,8 @@
     "android-wifi-scanning",
     "iphone-significant-locations",
     "full-page-screenshot",
-    "wifi-qr-share"
+    "wifi-qr-share",
+    "iphone-level"
   ],
   "ads_done": 52,
   "series_done": [
