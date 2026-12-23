@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79378",
-  "tg:theyseeku/40426",
-  "tg:program_job/6751",
-  "tg:zakazy_freelance/79379",
   "rss:https://www.fl.ru/projects/5521574/zapustit-reklamu-v-yandeks-direkte-.html",
   "tg:makingmoney/221",
   "rss:https://www.fl.ru/projects/5529107/programmist-1szup-zagruzka-zarplatyi-iz-oblachnyih-tablits-po-api-i-otpravka-vedomostey-v-sberbank.html",
@@ -4999,7 +4995,11 @@
   "tg:FreelanceBay/17066",
   "tg:sova_freelance/17047",
   "tg:freelancce/17215",
-  "tg:sova_freelance/17048"
+  "tg:sova_freelance/17048",
+  "tg:FreelanceBay/17067",
+  "tg:sova_freelance/17049",
+  "tg:freelancce/17216",
+  "tg:FrWork3/16576"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
