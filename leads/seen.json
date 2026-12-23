@@ -1,9 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529099/napisat-otzyiv-na-kartah.html",
-  "rss:https://www.fl.ru/projects/5529100/rassyilka-pisem-350-sht-individualnyih-ili-tipovyih-cherez-unisender.html",
-  "tg:FreeWorkFeed/4277",
-  "tg:zakazy_freelance/79361",
   "tg:zakazy_freelance/79362",
   "tg:program_job/6748",
   "tg:zakazy_freelance/79363",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7424",
   "tg:program_job/7425",
   "tg:program_job/7426",
-  "tg:program_job/7427"
+  "tg:program_job/7427",
+  "tg:freelancce/17209",
+  "tg:sova_freelance/17042",
+  "tg:FrWork3/16570",
+  "tg:FrWork3/16571"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
