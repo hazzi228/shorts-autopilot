@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79416",
-  "rss:https://www.fl.ru/projects/5529125/ischem-ispolnitelya-dlya-sozdaniya-sayta-stroitelnyih-uslug.html",
-  "tg:theyseeku/40432",
-  "tg:zakazy_freelance/79417",
   "tg:zakazy_freelance/79418",
   "tg:zakazy_it/384",
   "tg:zakazy_freelance/79419",
@@ -4999,7 +4995,11 @@
   "tg:freelancce/17232",
   "tg:FreelanceBay/17076",
   "tg:digitaltender/5692",
-  "tg:sova_freelance/17061"
+  "tg:sova_freelance/17061",
+  "tg:digitaltender/5693",
+  "tg:freelancce/17233",
+  "tg:FrWork3/16583",
+  "tg:digitaltender/5694"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
