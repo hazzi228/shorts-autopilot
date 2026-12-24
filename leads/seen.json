@@ -1,12 +1,5 @@
 {
  "ids": [
-  "tg:digitaltender/5632",
-  "tg:zakazy_freelance/79403",
-  "tg:freelancetaverna/4170",
-  "tg:theyseeku/40430",
-  "tg:zakazy_freelance/79404",
-  "tg:onlinevakansii/10809",
-  "tg:zakazy_freelance/79405",
   "tg:zakazy_freelance/79406",
   "tg:zakazy_freelance/79407",
   "rss:https://www.fl.ru/projects/5529121/dorisovat-blok-v-makete-figma.html",
@@ -4999,7 +4992,14 @@
   "tg:program_job/7443",
   "tg:sova_freelance/17058",
   "tg:freelancce/17228",
-  "tg:program_job/7444"
+  "tg:program_job/7444",
+  "tg:frilancekomfort/14611",
+  "tg:frilancekomfort/14612",
+  "tg:program_job/7445",
+  "tg:FrWork3/16581",
+  "tg:freelancce/17229",
+  "tg:freelancce/17230",
+  "tg:sova_freelance/17059"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
