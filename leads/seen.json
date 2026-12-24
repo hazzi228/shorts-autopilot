@@ -1,8 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529117/sozdat-vyikroyku-v-coreldraw.html",
-  "rss:https://www.fl.ru/projects/5529119/konsultatsiya-i-ili-vedenie-yandeks-direkta-b2b-oborudovanie-dlya-ohranyi-obyektov-.html",
-  "tg:zakazy_freelance/79402",
   "tg:digitaltender/5632",
   "tg:zakazy_freelance/79403",
   "tg:freelancetaverna/4170",
@@ -4999,7 +4996,10 @@
   "tg:FreelanceBay/17073",
   "tg:freelancce/17227",
   "tg:sova_freelance/17057",
-  "tg:program_job/7443"
+  "tg:program_job/7443",
+  "tg:sova_freelance/17058",
+  "tg:freelancce/17228",
+  "tg:program_job/7444"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
