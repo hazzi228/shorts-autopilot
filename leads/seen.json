@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79408",
-  "tg:zakazy_freelance/79409",
-  "tg:theyseeku/40431",
-  "tg:zakazy_freelance/79410",
   "tg:frilancekomfort/14412",
   "rss:https://www.fl.ru/projects/5529123/spapsit-sayt.html",
   "tg:zakazy_freelance/79411",
@@ -4999,7 +4995,11 @@
   "tg:sova_freelance/17059",
   "tg:program_job/7446",
   "tg:program_job/7447",
-  "tg:sova_freelance/17060"
+  "tg:sova_freelance/17060",
+  "tg:FreelanceBay/17074",
+  "tg:rabotka_zdes/13661",
+  "tg:freelancce/17231",
+  "tg:program_job/7448"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5440,7 +5440,8 @@
   "98861ff615d6228da85c907afec604ca",
   "79c1dbf1b78f6790d5e148f6cedb7078",
   "45df60b74624274b68dd6bd1f8628c32",
-  "c5d3704954c66db363cf32a2161e69dd"
+  "c5d3704954c66db363cf32a2161e69dd",
+  "ef34755fec0b53fe417a2c2969928fc5"
  ],
  "chat_ids": [
   "8301728829"
