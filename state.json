@@ -173,7 +173,7 @@
     "android-app-pinning",
     "iphone-text-replacement"
   ],
-  "ads_done": 54,
+  "ads_done": 55,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -199,6 +199,7 @@
     "ad-skin-gambling-2016",
     "ad-axie-ronin",
     "ad-pikachu-card",
-    "ad-steam-api-scam"
+    "ad-steam-api-scam",
+    "ad-chargeback-scam"
   ]
 }
