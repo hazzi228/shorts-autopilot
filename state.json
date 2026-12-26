@@ -175,7 +175,7 @@
     "find-my-android",
     "silence-unknown-callers"
   ],
-  "ads_done": 55,
+  "ads_done": 56,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -202,6 +202,7 @@
     "ad-axie-ronin",
     "ad-pikachu-card",
     "ad-steam-api-scam",
-    "ad-chargeback-scam"
+    "ad-chargeback-scam",
+    "ad-free-skins-phishing"
   ]
 }
