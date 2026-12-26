@@ -1,8 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529139/prodvijenie-mastera-permanentnogo-makiyaja-v-moskve.html",
-  "rss:https://www.fl.ru/projects/5529133/dizayn-lendinga.html",
-  "rss:https://www.fl.ru/projects/5529129/sozdat-4-videorilsa.html",
   "rss:https://www.fl.ru/projects/5529158/nujen-tsvetovoy-profil-dlya-printera-epson-l18050.html",
   "rss:https://www.fl.ru/projects/5529159/sostavlenie-dogovora-na-okazanie-it-uslug.html",
   "tg:zakazy_freelance/79570",
@@ -4999,7 +4996,10 @@
   "tg:sova_freelance/17076",
   "tg:freelancce/17253",
   "tg:sova_freelance/17077",
-  "tg:FrWork3/16592"
+  "tg:FrWork3/16592",
+  "tg:FreelanceBay/17090",
+  "tg:program_job/7465",
+  "tg:freelancce/17254"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
