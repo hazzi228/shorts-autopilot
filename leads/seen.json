@@ -1,10 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79463",
-  "tg:zakazy_freelance/79464",
-  "tg:zakazy_freelance/79465",
-  "tg:zakazy_freelance/79466",
-  "tg:zakazy_freelance/79467",
   "rss:https://www.fl.ru/projects/5529145/zarabotat-deneg-.html",
   "tg:zakazy_freelance/79468",
   "tg:zakazy_freelance/79469",
@@ -4999,7 +4994,12 @@
   "tg:FrWork3/16590",
   "tg:sova_freelance/17074",
   "tg:FreelanceBay/17087",
-  "tg:freelancce/17249"
+  "tg:freelancce/17249",
+  "tg:program_job/7464",
+  "tg:sova_freelance/17075",
+  "tg:FrWork3/16591",
+  "tg:freelancce/17250",
+  "tg:FreelanceBay/17088"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
