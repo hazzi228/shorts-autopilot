@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79596",
-  "tg:zakazy_freelance/79597",
-  "tg:zakazy_freelance/79598",
-  "tg:freelancce/16733",
   "tg:getwork25/5117",
   "rss:https://www.fl.ru/projects/5529132/dorabotka-python-bota-pyrakbr-dlya-black-russia-rabota-s-paketami-dannyih-avto-kapcha-i-navigatsiya.html",
   "tg:zakazy_freelance/79599",
@@ -4999,7 +4995,11 @@
   "tg:program_job/7470",
   "tg:rabotka_zdes/13667",
   "tg:FreelanceBay/17098",
-  "tg:digitaltender/5698"
+  "tg:digitaltender/5698",
+  "tg:FrWork3/16596",
+  "tg:digitaltender/5699",
+  "tg:frilancekomfort/14622",
+  "tg:freelancce/17263"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
