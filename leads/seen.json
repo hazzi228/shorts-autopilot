@@ -1,11 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_it/386",
-  "tg:zakazy_freelance/79586",
-  "tg:zakazy_freelance/79587",
-  "tg:zakazy_freelance/79588",
-  "tg:zakazy_freelance/79589",
-  "rss:https://www.fl.ru/projects/5529143/ii-animatsii-dlya-video-meppinga.html",
   "tg:zakazy_freelance/79590",
   "tg:zakazy_freelance/79591",
   "tg:zakazy_freelance/79592",
@@ -4999,7 +4993,13 @@
   "tg:freelancce/17258",
   "tg:rabotka_zdes/13665",
   "tg:program_job/7468",
-  "tg:freelancce/17259"
+  "tg:freelancce/17259",
+  "tg:rabotka_zdes/13666",
+  "tg:FreelanceBay/17096",
+  "tg:sova_freelance/17081",
+  "tg:sova_freelance/17082",
+  "tg:FrWork3/16595",
+  "tg:freelancce/17260"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5443,7 +5443,8 @@
   "c5d3704954c66db363cf32a2161e69dd",
   "ef34755fec0b53fe417a2c2969928fc5",
   "9f7cb356458a3f296e9cc2846b7c0725",
-  "ef41fde02f8dac0f56f8e3903b8bacb1"
+  "ef41fde02f8dac0f56f8e3903b8bacb1",
+  "dbe12f039da0f38cfc46810d6f34d355"
  ],
  "chat_ids": [
   "8301728829"
