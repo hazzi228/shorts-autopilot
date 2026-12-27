@@ -177,7 +177,7 @@
     "samsung-secure-folder",
     "copy-text-from-photo"
   ],
-  "ads_done": 56,
+  "ads_done": 57,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -205,6 +205,7 @@
     "ad-pikachu-card",
     "ad-steam-api-scam",
     "ad-chargeback-scam",
-    "ad-free-skins-phishing"
+    "ad-free-skins-phishing",
+    "ad-steam-limited-account"
   ]
 }
