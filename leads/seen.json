@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79626",
-  "tg:zakazy_freelance/79627",
   "tg:zakazy_freelance/79628",
   "rss:https://www.fl.ru/projects/5529174/etl-sistema-westcall--excel-vremenno--raschtnyiy-sloy--otcht-power-bi-3-razdela-s-power-bi-.html",
   "rss:https://www.fl.ru/projects/5529176/nastroit-kloda-dlya-korrektnoy-rabotyi-bez-blokirovok.html",
@@ -4999,7 +4997,9 @@
   "tg:freelancce/17273",
   "tg:program_job/7487",
   "tg:program_job/7488",
-  "tg:freelancce/17274"
+  "tg:freelancce/17274",
+  "tg:program_job/7489",
+  "tg:program_job/7490"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5445,7 +5445,8 @@
   "9f7cb356458a3f296e9cc2846b7c0725",
   "ef41fde02f8dac0f56f8e3903b8bacb1",
   "dbe12f039da0f38cfc46810d6f34d355",
-  "1aca1e10a8d22adbec9666fda42d0a17"
+  "1aca1e10a8d22adbec9666fda42d0a17",
+  "a0ac973bd6cb9b0fb7588d6b43650c8e"
  ],
  "chat_ids": [
   "8301728829"
