@@ -179,7 +179,7 @@
     "offline-maps",
     "iphone-sleep-timer"
   ],
-  "ads_done": 57,
+  "ads_done": 58,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -208,6 +208,7 @@
     "ad-steam-api-scam",
     "ad-chargeback-scam",
     "ad-free-skins-phishing",
-    "ad-steam-limited-account"
+    "ad-steam-limited-account",
+    "ad-varoufakis-valve"
   ]
 }
