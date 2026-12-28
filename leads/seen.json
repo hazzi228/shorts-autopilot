@@ -1,7 +1,5 @@
 {
  "ids": [
-  "tg:freelancce/16734",
-  "tg:makingmoney/241",
   "tg:zakazy_freelance/79625",
   "tg:getwork25/5118",
   "tg:frilancekomfort/14415",
@@ -4999,7 +4997,9 @@
   "tg:program_job/7484",
   "tg:FrWork3/16602",
   "tg:FreelanceBay/17107",
-  "tg:program_job/7485"
+  "tg:program_job/7485",
+  "tg:program_job/7486",
+  "tg:freelancce/17273"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
