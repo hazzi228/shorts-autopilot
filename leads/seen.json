@@ -1,8 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529140/katalog-na-produktsii-v-formate-a4-dlya-proizvoditelya-santehniki-i-mebeli-.html",
-  "rss:https://www.fl.ru/projects/5529164/bot-na-ii.html",
-  "tg:zakazy_freelance/79601",
   "rss:https://www.fl.ru/projects/5529168/montaj-20-video-rils-s-sozdaniem-vstavkok-ii-video.html",
   "rss:https://www.fl.ru/projects/5529151/neobhodimo-peredelat-sayt-.html",
   "rss:https://www.fl.ru/projects/5529126/zamenit-v-pesne-slova-ostaviv-golos-i-muzyiku.html",
@@ -4999,7 +4996,10 @@
   "tg:program_job/7471",
   "tg:program_job/7472",
   "tg:freelancce/17266",
-  "tg:program_job/7473"
+  "tg:program_job/7473",
+  "tg:FreelanceBay/17101",
+  "tg:frilancekomfort/14624",
+  "tg:freelancce/17267"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
