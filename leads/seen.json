@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_freelance/79639",
-  "tg:zakazy_freelance/79640",
-  "tg:FreelanceBay/16778",
-  "tg:zakazy_freelance/79641",
   "tg:sova_freelance/16771",
   "rss:https://www.fl.ru/projects/5529185/sverstat-melkie-elementyi-za-nebolshie-dengi.html",
   "tg:sova_freelance/16772",
@@ -4999,7 +4995,11 @@
   "tg:freelancce/17279",
   "tg:rabotka_zdes/13670",
   "tg:program_job/7495",
-  "tg:program_job/7496"
+  "tg:program_job/7496",
+  "tg:frilancekomfort/14631",
+  "tg:freelancce/17280",
+  "tg:FreelanceBay/17113",
+  "tg:rabotka_zdes/13671"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
