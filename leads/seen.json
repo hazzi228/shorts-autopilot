@@ -1,9 +1,5 @@
 {
  "ids": [
-  "tg:sova_freelance/16771",
-  "rss:https://www.fl.ru/projects/5529185/sverstat-melkie-elementyi-za-nebolshie-dengi.html",
-  "tg:sova_freelance/16772",
-  "tg:zakazy_freelance/79642",
   "tg:program_job/6758",
   "tg:zakazy_freelance/79643",
   "tg:zakazy_freelance/79644",
@@ -4999,7 +4995,11 @@
   "tg:frilancekomfort/14631",
   "tg:freelancce/17280",
   "tg:FreelanceBay/17113",
-  "tg:rabotka_zdes/13671"
+  "tg:rabotka_zdes/13671",
+  "tg:FrWork3/16605",
+  "tg:freelancce/17281",
+  "tg:program_job/7497",
+  "tg:program_job/7498"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
@@ -5446,7 +5446,8 @@
   "ef41fde02f8dac0f56f8e3903b8bacb1",
   "dbe12f039da0f38cfc46810d6f34d355",
   "1aca1e10a8d22adbec9666fda42d0a17",
-  "a0ac973bd6cb9b0fb7588d6b43650c8e"
+  "a0ac973bd6cb9b0fb7588d6b43650c8e",
+  "539bb92f09470e525cc667d2e0f0b079"
  ],
  "chat_ids": [
   "8301728829"
