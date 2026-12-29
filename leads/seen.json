@@ -1,8 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529178/dizayn-lendinga-v-figme.html",
-  "rss:https://www.fl.ru/projects/5529179/nujno-sdelat-smetu-i-proekt-na-modulnoe-pomeschenie.html",
-  "tg:zakazy_freelance/79629",
   "rss:https://www.fl.ru/projects/5529180/ischem-spetsialista-po-parsingu-i-tehnicheskomu-auditu.html",
   "tg:zakazy_freelance/79630",
   "tg:FreeWorkFeed/4281",
@@ -4999,7 +4996,10 @@
   "tg:frilancekomfort/14628",
   "tg:FreelanceBay/17108",
   "tg:program_job/7491",
-  "tg:freelancce/17275"
+  "tg:freelancce/17275",
+  "tg:FrWork3/16603",
+  "tg:sova_freelance/17089",
+  "tg:FreelanceBay/17109"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
