@@ -1,13 +1,5 @@
 {
  "ids": [
-  "rss:https://www.fl.ru/projects/5529182/kto-1-otvetit-tomu-dengi.html",
-  "tg:theyseeku/40445",
-  "tg:freelancce/16735",
-  "tg:onlinevakansii/10810",
-  "tg:frilancekomfort/14416",
-  "tg:zakazy_freelance/79638",
-  "tg:program_job/6757",
-  "rss:https://www.fl.ru/projects/5529184/nastroit-svoy-server-dlya-email-rassyilki-postfix-postal-spf-dkim-dmarc--soprovojdenie.html",
   "tg:zakazy_freelance/79639",
   "tg:zakazy_freelance/79640",
   "tg:FreelanceBay/16778",
@@ -4999,7 +4991,15 @@
   "tg:sova_freelance/17094",
   "tg:FreelanceBay/17111",
   "tg:FrWork3/16604",
-  "tg:freelancce/17278"
+  "tg:freelancce/17278",
+  "tg:sova_freelance/17095",
+  "tg:program_job/7493",
+  "tg:program_job/7494",
+  "tg:FreelanceBay/17112",
+  "tg:freelancce/17279",
+  "tg:rabotka_zdes/13670",
+  "tg:program_job/7495",
+  "tg:program_job/7496"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
