@@ -1,8 +1,5 @@
 {
  "ids": [
-  "tg:zakazy_it/389",
-  "rss:https://www.fl.ru/projects/5529196/dorabotat-prezentatsiyu.html",
-  "rss:https://www.fl.ru/projects/5529198/trebuetsya-sistemnyiy-administrator---devops-injener-windows-infrastructure---networking---hyper-v.html",
   "tg:zakazy_freelance/79662",
   "tg:zakazy_freelance/79663",
   "tg:freelancce/16737",
@@ -4999,7 +4996,10 @@
   "tg:sova_freelance/17099",
   "tg:sova_freelance/17100",
   "tg:program_job/7506",
-  "tg:sova_freelance/17101"
+  "tg:sova_freelance/17101",
+  "tg:freelancce/17288",
+  "tg:program_job/7507",
+  "tg:program_job/7508"
  ],
  "prints": [
   "26a9ac8a749827aab4ad7fd9b96c0cd5",
