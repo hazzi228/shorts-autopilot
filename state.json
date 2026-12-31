@@ -185,7 +185,7 @@
     "missing-gigabytes",
     "lava-lamps-internet"
   ],
-  "ads_done": 60,
+  "ads_done": 61,
   "series_done": [
     "internet-1",
     "internet-2",
@@ -217,6 +217,7 @@
     "ad-steam-limited-account",
     "ad-varoufakis-valve",
     "ad-fortnite-refund",
-    "ad-minecraft-microsoft"
+    "ad-minecraft-microsoft",
+    "ad-wow-gold-farmers"
   ]
 }
